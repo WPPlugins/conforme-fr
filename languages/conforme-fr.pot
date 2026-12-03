@@ -1,0 +1,2119 @@
+# Copyright (C) 2026 Facilitech
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Conforme FR – French Compliance for WooCommerce 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/conforme-fr\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-02T15:29:40+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: conforme-fr\n"
+
+#. Plugin Name of the plugin
+#: conforme-fr.php
+msgid "Conforme FR – French Compliance for WooCommerce"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: conforme-fr.php
+msgid "https://conforme-wp.fr/"
+msgstr ""
+
+#. Description of the plugin
+#: conforme-fr.php
+msgid "Aide les boutiques WooCommerce françaises à afficher le prix de référence Omnibus et les informations avant achat (droit de rétractation)."
+msgstr ""
+
+#. Author of the plugin
+#: conforme-fr.php
+msgid "Facilitech"
+msgstr ""
+
+#. Author URI of the plugin
+#: conforme-fr.php
+msgid "https://facilitech.fr/"
+msgstr ""
+
+#. translators: 1: plugin name, 2: minimum PHP version, 3: current PHP version.
+#: conforme-fr.php:47
+#, php-format
+msgid "%1$s nécessite PHP %2$s minimum. Version actuelle : %3$s."
+msgstr ""
+
+#: src/Admin/Admin_Menu.php:52
+#: src/Admin/Admin_Menu.php:53
+#: src/Admin/Dashboard_Page.php:109
+msgid "Conformité FR"
+msgstr ""
+
+#: src/Admin/Admin_Menu.php:63
+#: src/Admin/Admin_Menu.php:64
+msgid "Tableau de bord"
+msgstr ""
+
+#: src/Admin/Admin_Menu.php:72
+#: src/Admin/Admin_Menu.php:73
+#: src/Admin/Dashboard_Page.php:342
+#: src/Admin/Settings_Page.php:603
+#: src/Compliance/Score_Calculator.php:282
+#: src/Compliance/Score_Calculator.php:297
+#: src/Compliance/Score_Calculator.php:336
+#: src/Compliance/Score_Calculator.php:351
+#: src/Compliance/Score_Calculator.php:369
+#: src/Modules/Precontractuel/Module.php:40
+msgid "Infos avant achat"
+msgstr ""
+
+#: src/Admin/Admin_Menu.php:88
+#: src/Admin/Admin_Menu.php:89
+#: src/Admin/Help_Page.php:54
+#: src/Admin/Settings_Page.php:161
+msgid "Réglages"
+msgstr ""
+
+#: src/Admin/Admin_Menu.php:97
+#: src/Admin/Admin_Menu.php:98
+#: src/Admin/Help_Page.php:66
+msgid "Aide"
+msgstr ""
+
+#: src/Admin/Dashboard_Page.php:81
+#: src/Licensing/License_Manager.php:267
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:853
+msgid "Vous n'avez pas les droits suffisants pour effectuer cette action."
+msgstr ""
+
+#: src/Admin/Dashboard_Page.php:95
+#: src/Admin/Help_Page.php:37
+#: src/Admin/Settings_Page.php:150
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:315
+msgid "Vous n'avez pas les droits suffisants pour accéder à cette page."
+msgstr ""
+
+#: src/Admin/Dashboard_Page.php:130
+msgid "Prise en main"
+msgstr ""
+
+#: src/Admin/Dashboard_Page.php:132
+msgid "Bienvenue — comment lire cette page"
+msgstr ""
+
+#: src/Admin/Dashboard_Page.php:133
+msgid "Trois repères pour démarrer en 1 minute."
+msgstr ""
+
+#: src/Admin/Dashboard_Page.php:136
+msgid "1. Le score"
+msgstr ""
+
+#: src/Admin/Dashboard_Page.php:136
+msgid "Un indicateur sur les obligations suivies, pas une certification."
+msgstr ""
+
+#: src/Admin/Dashboard_Page.php:137
+msgid "2. À corriger"
+msgstr ""
+
+#: src/Admin/Dashboard_Page.php:137
+msgid "Ce qui demande une action, avec la correction proposée."
+msgstr ""
+
+#: src/Admin/Dashboard_Page.php:138
+msgid "3. Les obligations"
+msgstr ""
+
+#: src/Admin/Dashboard_Page.php:138
+msgid "Le détail par loi, avec une référence indicative."
+msgstr ""
+
+#: src/Admin/Dashboard_Page.php:143
+msgid "J'ai compris"
+msgstr ""
+
+#: src/Admin/Dashboard_Page.php:162
+msgid "État de conformité"
+msgstr ""
+
+#. translators: 1: followed obligations, 2: total obligations.
+#: src/Admin/Dashboard_Page.php:171
+#, php-format
+msgid "Score sur %1$d obligations suivies, sur %2$d"
+msgstr ""
+
+#. translators: %d: total obligations.
+#: src/Admin/Dashboard_Page.php:173
+#, php-format
+msgid "Score sur les %d obligations"
+msgstr ""
+
+#. translators: %d: count.
+#: src/Admin/Dashboard_Page.php:179
+#, php-format
+msgid "%d en place"
+msgid_plural "%d en place"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: count.
+#: src/Admin/Dashboard_Page.php:180
+#, php-format
+msgid "%d à corriger"
+msgstr ""
+
+#. translators: %d: count.
+#: src/Admin/Dashboard_Page.php:182
+#, php-format
+msgid "%d disponible avec une licence"
+msgid_plural "%d disponibles avec une licence"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/Dashboard_Page.php:189
+msgid "Statut des obligations"
+msgstr ""
+
+#: src/Admin/Dashboard_Page.php:211
+msgid "Corriger le point en attente"
+msgid_plural "Corriger les points en attente"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: count.
+#: src/Admin/Dashboard_Page.php:216
+#, php-format
+msgid "Suivre %d autre obligation"
+msgid_plural "Suivre les %d autres obligations"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/Dashboard_Page.php:218
+msgid "Calculé à chaque chargement"
+msgstr ""
+
+#: src/Admin/Dashboard_Page.php:228
+msgid "Avec une licence"
+msgstr ""
+
+#. translators: %d: count.
+#: src/Admin/Dashboard_Page.php:229
+#, php-format
+msgid "%d obligations suivies"
+msgstr ""
+
+#. translators: %d: count.
+#: src/Admin/Dashboard_Page.php:230
+msgid "Les modules Pro et Facturation complètent les modules gratuits."
+msgstr ""
+
+#: src/Admin/Dashboard_Page.php:243
+msgid "Votre licence"
+msgstr ""
+
+#. translators: %s: date.
+#: src/Admin/Dashboard_Page.php:250
+#, php-format
+msgid "Jusqu'au %s."
+msgstr ""
+
+#: src/Admin/Dashboard_Page.php:254
+msgid "Gérer"
+msgstr ""
+
+#: src/Admin/Dashboard_Page.php:269
+#: src/Admin/Dashboard_Page.php:584
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:397
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:537
+msgid "À corriger"
+msgstr ""
+
+#. translators: %d: minutes.
+#: src/Admin/Dashboard_Page.php:271
+#, php-format
+msgid "Environ %d min"
+msgstr ""
+
+#: src/Admin/Dashboard_Page.php:277
+msgid "Rien à corriger pour le moment."
+msgstr ""
+
+#: src/Admin/Dashboard_Page.php:278
+msgid "Les obligations suivies ne signalent aucun point."
+msgstr ""
+
+#. translators: %d: count.
+#: src/Admin/Dashboard_Page.php:295
+#, php-format
+msgid "Voir %d autre produit →"
+msgid_plural "Voir les %d autres produits →"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/Dashboard_Page.php:345
+msgid "Vos listes affichent le prix le plus bas, mais le client arrive sur une option plus chère."
+msgstr ""
+
+#: src/Admin/Dashboard_Page.php:351
+msgid "Corriger automatiquement"
+msgstr ""
+
+#: src/Admin/Dashboard_Page.php:354
+msgid "Voir le produit"
+msgstr ""
+
+#: src/Admin/Dashboard_Page.php:356
+msgid "Ignorer"
+msgstr ""
+
+#. translators: %d: count.
+#: src/Admin/Dashboard_Page.php:372
+#, php-format
+msgid "Vos %d obligations"
+msgstr ""
+
+#. translators: %d: count.
+#: src/Admin/Dashboard_Page.php:376
+#, php-format
+msgid "%d suivie"
+msgid_plural "%d suivies"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: count.
+#: src/Admin/Dashboard_Page.php:380
+#, php-format
+msgid "%d en aperçu"
+msgid_plural "%d en aperçu"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/Dashboard_Page.php:417
+msgid "Aperçu"
+msgstr ""
+
+#: src/Admin/Dashboard_Page.php:428
+msgid "Débloquer →"
+msgstr ""
+
+#: src/Admin/Dashboard_Page.php:441
+msgid "Licences Conforme WP"
+msgstr ""
+
+#: src/Admin/Dashboard_Page.php:442
+msgid "Suivez les six obligations depuis le même écran."
+msgstr ""
+
+#: src/Admin/Dashboard_Page.php:444
+msgid "Pro : AGEC, accessibilité et pages légales"
+msgstr ""
+
+#: src/Admin/Dashboard_Page.php:445
+msgid "Facturation : factures Factur-X et numérotation"
+msgstr ""
+
+#: src/Admin/Dashboard_Page.php:446
+msgid "Tout inclus : Pro et Facturation"
+msgstr ""
+
+#: src/Admin/Dashboard_Page.php:447
+msgid "Mises à jour et support en français"
+msgstr ""
+
+#: src/Admin/Dashboard_Page.php:451
+msgid "À partir de"
+msgstr ""
+
+#: src/Admin/Dashboard_Page.php:451
+msgid "HT / an"
+msgstr ""
+
+#: src/Admin/Dashboard_Page.php:452
+msgid "Abonnement annuel, résiliable à tout moment avant l'échéance."
+msgstr ""
+
+#: src/Admin/Dashboard_Page.php:453
+msgid "Comparer les offres"
+msgstr ""
+
+#: src/Admin/Dashboard_Page.php:454
+msgid "J'ai déjà une clé"
+msgstr ""
+
+#. translators: %s: version.
+#: src/Admin/Dashboard_Page.php:465
+#: src/Admin/Help_Page.php:52
+#, php-format
+msgid "Conformité FR %s"
+msgstr ""
+
+#: src/Admin/Dashboard_Page.php:467
+#: src/Admin/Help_Page.php:116
+msgid "Shortcodes"
+msgstr ""
+
+#: src/Admin/Dashboard_Page.php:468
+msgid "Aide et support"
+msgstr ""
+
+#: src/Admin/Dashboard_Page.php:546
+msgid "Une action est nécessaire."
+msgstr ""
+
+#: src/Admin/Dashboard_Page.php:550
+msgid "Vos bases sont en place."
+msgstr ""
+
+#: src/Admin/Dashboard_Page.php:556
+msgid "Aucun point à corriger"
+msgstr ""
+
+#. translators: %d: count.
+#: src/Admin/Dashboard_Page.php:558
+#, php-format
+msgid "%d point à corriger"
+msgid_plural "%d points à corriger"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: count.
+#: src/Admin/Dashboard_Page.php:563
+#, php-format
+msgid "%d obligation non suivie"
+msgid_plural "%d obligations non suivies"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/Dashboard_Page.php:582
+msgid "En place"
+msgstr ""
+
+#: src/Admin/Dashboard_Page.php:583
+#: src/Admin/Dashboard_Page.php:598
+#: src/Admin/Settings_Page.php:575
+msgid "Facturation"
+msgstr ""
+
+#: src/Admin/Dashboard_Page.php:583
+#: src/Admin/Help_Page.php:110
+#: src/Admin/Help_Page.php:136
+#: src/Admin/Help_Page.php:158
+#: src/Admin/Settings_Page.php:373
+#: src/Admin/Settings_Page.php:575
+#: src/Compliance/Compliance_Item.php:69
+#: src/Support/Formatting.php:80
+msgid "Pro"
+msgstr ""
+
+#: src/Admin/Dashboard_Page.php:593
+msgid "Omnibus"
+msgstr ""
+
+#: src/Admin/Dashboard_Page.php:594
+msgid "Infos achat"
+msgstr ""
+
+#: src/Admin/Dashboard_Page.php:595
+msgid "AGEC"
+msgstr ""
+
+#: src/Admin/Dashboard_Page.php:596
+msgid "Accessibilité"
+msgstr ""
+
+#: src/Admin/Dashboard_Page.php:597
+#: src/Admin/Settings_Page.php:615
+#: src/Compliance/Score_Calculator.php:622
+msgid "Pages légales"
+msgstr ""
+
+#: src/Admin/Help_Page.php:49
+msgid "Aucun résultat. Essayez un autre mot, ou écrivez au support."
+msgstr ""
+
+#: src/Admin/Help_Page.php:55
+msgid "Toutes les questions fréquentes"
+msgstr ""
+
+#: src/Admin/Help_Page.php:67
+msgid "Comment pouvons-nous vous aider ?"
+msgstr ""
+
+#: src/Admin/Help_Page.php:69
+msgid "Contacter le support →"
+msgstr ""
+
+#: src/Admin/Help_Page.php:72
+msgid "Rechercher dans l'aide"
+msgstr ""
+
+#: src/Admin/Help_Page.php:74
+msgid "Rechercher un shortcode, un bloc, une question…"
+msgstr ""
+
+#: src/Admin/Help_Page.php:77
+msgid "Fréquent :"
+msgstr ""
+
+#: src/Admin/Help_Page.php:78
+msgid "Prix Omnibus avec Elementor"
+msgstr ""
+
+#: src/Admin/Help_Page.php:79
+msgid "La mention ne s'affiche pas"
+msgstr ""
+
+#: src/Admin/Help_Page.php:80
+msgid "Plugins d'options produit"
+msgstr ""
+
+#: src/Admin/Help_Page.php:89
+msgid "Démarrer selon votre outil"
+msgstr ""
+
+#: src/Admin/Help_Page.php:92
+msgid "Automatique (recommandé)"
+msgstr ""
+
+#: src/Admin/Help_Page.php:92
+msgid "Rien à coller : choisissez la position dans Réglages."
+msgstr ""
+
+#: src/Admin/Help_Page.php:96
+msgid "Éditeur de blocs"
+msgstr ""
+
+#: src/Admin/Help_Page.php:96
+msgid "Ajoutez les blocs Conformité FR depuis l'inserteur."
+msgstr ""
+
+#: src/Admin/Help_Page.php:100
+msgid "Elementor et builders"
+msgstr ""
+
+#: src/Admin/Help_Page.php:100
+msgid "Collez un shortcode dans le widget prévu pour cela."
+msgstr ""
+
+#: src/Admin/Help_Page.php:108
+msgid "Tous"
+msgstr ""
+
+#: src/Admin/Help_Page.php:109
+msgid "Gratuits"
+msgstr ""
+
+#: src/Admin/Help_Page.php:117
+msgid "À coller dans une page, un widget ou un module de builder."
+msgstr ""
+
+#: src/Admin/Help_Page.php:119
+msgid "Filtrer les shortcodes"
+msgstr ""
+
+#: src/Admin/Help_Page.php:130
+msgid "Copier"
+msgstr ""
+
+#. translators: %s: license plan.
+#: src/Admin/Help_Page.php:136
+#: src/Admin/Page_Header.php:44
+#: src/Admin/Settings_Page.php:583
+#: src/Support/Formatting.php:84
+msgid "Gratuit"
+msgstr ""
+
+#: src/Admin/Help_Page.php:149
+msgid "Blocs Gutenberg"
+msgstr ""
+
+#: src/Admin/Help_Page.php:150
+msgid "Dans l'éditeur, tapez « / » puis « Conformité » pour les retrouver."
+msgstr ""
+
+#: src/Admin/Help_Page.php:170
+msgid "Questions fréquentes"
+msgstr ""
+
+#: src/Admin/Help_Page.php:187
+msgid "Vous ne trouvez pas la réponse ?"
+msgstr ""
+
+#: src/Admin/Help_Page.php:188
+msgid "Le support répond en français. Joignez les infos système pour une réponse plus rapide : elles ne contiennent pas votre clé de licence."
+msgstr ""
+
+#: src/Admin/Help_Page.php:190
+msgid "Copier les infos système"
+msgstr ""
+
+#: src/Admin/Help_Page.php:191
+msgid "Contacter le support"
+msgstr ""
+
+#: src/Admin/Help_Page.php:200
+msgid "Sans paramètre"
+msgstr ""
+
+#: src/Admin/Help_Page.php:201
+msgid "Option : product_id=\"123\" pour un produit précis"
+msgstr ""
+
+#: src/Admin/Help_Page.php:206
+msgid "Prix de référence Omnibus du produit."
+msgstr ""
+
+#: src/Admin/Help_Page.php:212
+msgid "Encart du droit de rétractation."
+msgstr ""
+
+#: src/Admin/Help_Page.php:213
+msgid "Option : context=\"checkout\" pour le texte affiché à la commande"
+msgstr ""
+
+#: src/Admin/Help_Page.php:218
+msgid "Méthode de vérification des avis clients."
+msgstr ""
+
+#: src/Admin/Help_Page.php:224
+msgid "Informations environnementales AGEC du produit."
+msgstr ""
+
+#: src/Admin/Help_Page.php:230
+msgid "Dernier texte relu d'une page légale."
+msgstr ""
+
+#: src/Admin/Help_Page.php:231
+msgid "slug : mentions-legales, politique-confidentialite, conditions-generales-vente ou retours-retractation"
+msgstr ""
+
+#: src/Admin/Help_Page.php:236
+msgid "Déclaration d'accessibilité configurée."
+msgstr ""
+
+#: src/Admin/Help_Page.php:242
+msgid "Mention compacte d'accessibilité."
+msgstr ""
+
+#: src/Admin/Help_Page.php:257
+#: src/Admin/Settings_Page.php:633
+msgid "Prix de référence Omnibus"
+msgstr ""
+
+#: src/Admin/Help_Page.php:261
+#: src/Admin/Settings_Page.php:642
+#: src/Modules/Precontractuel/Renderer.php:70
+#: src/Modules/Precontractuel/Renderer.php:111
+msgid "Droit de rétractation"
+msgstr ""
+
+#: src/Admin/Help_Page.php:265
+msgid "Vérification des avis"
+msgstr ""
+
+#: src/Admin/Help_Page.php:269
+msgid "Page légale"
+msgstr ""
+
+#: src/Admin/Help_Page.php:273
+msgid "Informations AGEC"
+msgstr ""
+
+#: src/Admin/Help_Page.php:277
+msgid "Déclaration d'accessibilité"
+msgstr ""
+
+#: src/Admin/Help_Page.php:281
+msgid "Mention accessibilité"
+msgstr ""
+
+#: src/Admin/Help_Page.php:293
+msgid "Comment afficher le prix Omnibus dans une fiche Elementor ?"
+msgstr ""
+
+#: src/Admin/Help_Page.php:294
+msgid "Dans votre modèle de fiche produit, ajoutez un widget « Code court » avec <code>[wccfr_prix_reference]</code>. Désactivez ensuite la mention automatique dans Réglages, pour ne pas l'afficher deux fois. Hors d'une fiche produit, précisez le produit : <code>[wccfr_prix_reference product_id=\"123\"]</code>."
+msgstr ""
+
+#: src/Admin/Help_Page.php:297
+msgid "La mention Omnibus ne s'affiche pas sur ma fiche produit"
+msgstr ""
+
+#: src/Admin/Help_Page.php:298
+msgid "Elle n'apparaît que sur les produits en promotion. Vérifiez que le module et la mention sont activés dans Réglages, puis que votre thème utilise les emplacements WooCommerce standards. Sinon, utilisez le shortcode ou le bloc."
+msgstr ""
+
+#: src/Admin/Help_Page.php:301
+msgid "Mes options produit viennent d'un autre plugin : sont-elles détectées ?"
+msgstr ""
+
+#: src/Admin/Help_Page.php:302
+msgid "Le diagnostic couvre les variations natives de WooCommerce. Pour un plugin d'options tiers, une intégration est nécessaire : votre développeur peut utiliser le filtre <code>wccfr_precontractuel_paid_option_findings</code>."
+msgstr ""
+
+#: src/Admin/Help_Page.php:305
+msgid "Où régler la position des mentions sur la fiche produit ?"
+msgstr ""
+
+#: src/Admin/Help_Page.php:306
+msgid "Dans Réglages › Mentions sur la boutique. Un aperçu montre le résultat en direct."
+msgstr ""
+
+#: src/Admin/Help_Page.php:309
+msgid "Le plugin garantit-il ma conformité juridique ?"
+msgstr ""
+
+#: src/Admin/Help_Page.php:310
+msgid "Non. Il automatise des mentions et signale des écarts, mais la validation finale reste celle du marchand ou de son conseil."
+msgstr ""
+
+#: src/Admin/Help_Page.php:328
+#: src/Admin/Help_Page.php:329
+#: src/Admin/Help_Page.php:331
+msgid "non installé"
+msgstr ""
+
+#: src/Admin/Help_Page.php:337
+msgid "aucun"
+msgstr ""
+
+#. translators: %s: license plan name.
+#: src/Admin/Page_Header.php:43
+#, php-format
+msgid "Formule %s"
+msgstr ""
+
+#: src/Admin/Page_Header.php:49
+msgid "Documentation"
+msgstr ""
+
+#: src/Admin/Page_Header.php:50
+msgid "Mon compte"
+msgstr ""
+
+#: src/Admin/Page_Header.php:52
+msgid "Passer à Pro"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:161
+msgid "Les valeurs par défaut conviennent à la plupart des boutiques."
+msgstr ""
+
+#: src/Admin/Settings_Page.php:166
+msgid "Sections des réglages"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:167
+#: src/Admin/Settings_Page.php:223
+#: src/Admin/Settings_Page.php:489
+msgid "Licence"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:168
+#: src/Admin/Settings_Page.php:316
+msgid "Modules"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:169
+msgid "Mentions boutique"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:170
+msgid "Avancé"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:171
+#: src/Admin/Settings_Page.php:518
+msgid "Zone sensible"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:186
+msgid "Modifications non enregistrées"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:187
+msgid "✓ Tout est enregistré"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:189
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:498
+msgid "Annuler"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:190
+msgid "Enregistrer"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:228
+msgid "Cette boutique est connectée à votre compte. Vérifiée automatiquement chaque jour."
+msgstr ""
+
+#: src/Admin/Settings_Page.php:229
+msgid "Les modules gratuits fonctionnent sans licence. Une clé débloque les modules payants de votre formule."
+msgstr ""
+
+#: src/Admin/Settings_Page.php:235
+msgid "Active"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:241
+msgid "Formule"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:242
+msgid "Renouvellement"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:242
+msgid "Non renseigné"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:244
+msgid "Sites activés"
+msgstr ""
+
+#. translators: 1: activated sites, 2: maximum.
+#: src/Admin/Settings_Page.php:250
+#, php-format
+msgid "%1$d sur %2$d"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:251
+msgid "Non applicable"
+msgstr ""
+
+#. translators: %s: masked license key.
+#: src/Admin/Settings_Page.php:269
+#, php-format
+msgid "Clé : %s"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:271
+msgid "Gérer l'abonnement →"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:277
+msgid "Changer de clé"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:298
+msgid "Clé de licence"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:301
+msgid "Activer"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:303
+msgid "Elle figure dans l'email de confirmation et dans"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:303
+msgid "votre espace client"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:317
+msgid "Activez seulement ce dont votre boutique a besoin. Un module désactivé n'affiche plus rien sur la boutique et garde ses réglages."
+msgstr ""
+
+#: src/Admin/Settings_Page.php:359
+msgid "Mentions sur la boutique"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:360
+msgid "Choisissez où chaque mention apparaît sur la fiche produit. L'aperçu se met à jour en direct."
+msgstr ""
+
+#: src/Admin/Settings_Page.php:381
+msgid "Afficher aussi lors du paiement"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:385
+msgid "Modifier le texte affiché"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:386
+msgid "Texte sur la vérification des avis"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:391
+msgid "Position"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:405
+msgid "Insertion manuelle possible avec les shortcodes"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:407
+msgid "tous les shortcodes"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:444
+msgid "Aperçu de la fiche produit"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:445
+msgid "Aperçu fiche produit"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:445
+msgid "Exemple"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:449
+msgid "Sweat Bio"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:453
+msgid "Description courte du produit."
+msgstr ""
+
+#: src/Admin/Settings_Page.php:455
+msgid "Ajouter au panier"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:457
+msgid "UGS : SB-01 · Catégorie : Sweats"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:460
+msgid "Description"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:460
+msgid "Avis"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:477
+msgid "Paramètres avancés"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:478
+msgid "À modifier uniquement à la demande du support"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:482
+msgid "URL de l'API"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:487
+msgid "Version du plugin"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:488
+msgid "Domaine"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:490
+msgid "Dernière vérification"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:491
+msgid "Réponse de l'API"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:492
+msgid "Jeton local"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:493
+msgid "Vérification hors-ligne"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:494
+msgid "Droits"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:494
+msgid "Aucun"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:498
+msgid "Copier les infos pour le support"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:500
+msgid "Vérifier la licence maintenant"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:501
+msgid "Désactiver sur ce domaine"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:519
+msgid "Par défaut, vos réglages et l'historique des prix sont conservés si vous désinstallez le plugin. L'historique des prix de référence ne peut pas être reconstitué une fois supprimé."
+msgstr ""
+
+#: src/Admin/Settings_Page.php:522
+msgid "Supprimer les données à la désinstallation…"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:525
+msgid "Oui, supprimer définitivement les réglages et l'historique des prix quand le plugin sera désinstallé."
+msgstr ""
+
+#: src/Admin/Settings_Page.php:570
+msgid "Plugin compagnon non installé."
+msgstr ""
+
+#: src/Admin/Settings_Page.php:572
+msgid "Nécessite WooCommerce."
+msgstr ""
+
+#: src/Admin/Settings_Page.php:572
+msgid "Non compris dans la licence actuelle."
+msgstr ""
+
+#. translators: %s: license plan.
+#: src/Admin/Settings_Page.php:583
+#, php-format
+msgid "Inclus dans %s"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:599
+msgid "Omnibus — prix de référence"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:600
+msgid "Prix le plus bas des 30 derniers jours."
+msgstr ""
+
+#: src/Admin/Settings_Page.php:604
+msgid "Rétractation, avis clients et prix affichés par défaut."
+msgstr ""
+
+#: src/Admin/Settings_Page.php:607
+msgid "AGEC — infos produit"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:608
+msgid "Triman, consignes de tri, substances."
+msgstr ""
+
+#: src/Admin/Settings_Page.php:611
+#: src/Compliance/Score_Calculator.php:495
+#: src/Compliance/Score_Calculator.php:511
+#: src/Compliance/Score_Calculator.php:527
+#: src/Compliance/Score_Calculator.php:552
+#: src/Compliance/Score_Calculator.php:568
+#: src/Compliance/Score_Calculator.php:587
+#: src/Compliance/Score_Calculator.php:607
+msgid "Accessibilité RGAA / EAA"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:612
+msgid "Document à publier et scan des pages."
+msgstr ""
+
+#: src/Admin/Settings_Page.php:616
+msgid "Mentions légales, CGV, confidentialité, retours."
+msgstr ""
+
+#: src/Admin/Settings_Page.php:619
+#: src/Compliance/Score_Calculator.php:707
+#: src/Compliance/Score_Calculator.php:733
+#: src/Compliance/Score_Calculator.php:749
+#: src/Compliance/Score_Calculator.php:766
+#: src/Support/Formatting.php:81
+msgid "Facturation électronique"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:620
+msgid "Factures Factur-X et numérotation continue."
+msgstr ""
+
+#: src/Admin/Settings_Page.php:634
+msgid "Le prix le plus bas des 30 derniers jours, sur les produits en promotion."
+msgstr ""
+
+#: src/Admin/Settings_Page.php:635
+msgid "Prix le plus bas des 30 derniers jours : 44,90 €"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:643
+msgid "Le délai et le formulaire type."
+msgstr ""
+
+#: src/Admin/Settings_Page.php:644
+msgid "Droit de rétractation : 14 jours · formulaire type"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:651
+#: src/Modules/Precontractuel/Renderer.php:95
+msgid "Vérification des avis clients"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:652
+msgid "Explique comment les avis sont contrôlés."
+msgstr ""
+
+#: src/Admin/Settings_Page.php:653
+msgid "Avis clients : comment ils sont contrôlés"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:660
+msgid "Informations AGEC produit"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:661
+msgid "Indices, consignes de tri, environnement."
+msgstr ""
+
+#: src/Admin/Settings_Page.php:662
+msgid "Recyclable · à déposer dans le bac de tri"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:691
+#: src/Support/WooCommerce.php:53
+msgid "Absent"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:695
+msgid "Présent et non expiré"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:696
+msgid "Présent mais expiré"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:701
+msgid "Clé publique absente"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:705
+msgid "Signature valide"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:706
+msgid "Signature invalide ou jeton expiré"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:720
+msgid "Licence activée."
+msgstr ""
+
+#: src/Admin/Settings_Page.php:721
+msgid "Activation impossible. Vérifiez la clé ou la disponibilité de l'API."
+msgstr ""
+
+#: src/Admin/Settings_Page.php:722
+#: src/Licensing/License_Manager.php:110
+msgid "Veuillez renseigner une clé de licence."
+msgstr ""
+
+#: src/Admin/Settings_Page.php:723
+msgid "Vérification de licence terminée."
+msgstr ""
+
+#: src/Admin/Settings_Page.php:724
+#: src/Licensing/License_Manager.php:162
+msgid "Licence désactivée localement."
+msgstr ""
+
+#: src/Admin/Settings_Page.php:752
+msgid "Mises à jour Pro"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:753
+msgid "Modèles de pages légales"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:754
+msgid "Scan d'accessibilité"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:755
+msgid "Déclaration PDF"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:756
+msgid "Multi-sites agence"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:757
+msgid "Mentions AGEC"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:758
+msgid "Factures électroniques"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:804
+#: src/Modules/Precontractuel/Renderer.php:180
+msgid "Les avis clients affichés sur ce site proviennent de clients ayant passé commande. Ils peuvent faire l'objet d'une modération avant publication."
+msgstr ""
+
+#: src/Compliance/Compliance_Item.php:67
+msgid "OK"
+msgstr ""
+
+#: src/Compliance/Compliance_Item.php:68
+msgid "À vérifier"
+msgstr ""
+
+#: src/Compliance/Compliance_Item.php:70
+msgid "Action requise"
+msgstr ""
+
+#: src/Compliance/Locked_Preview.php:28
+msgid "Pro ajoute les champs Triman, consignes de tri et substances aux fiches concernées."
+msgstr ""
+
+#: src/Compliance/Locked_Preview.php:32
+msgid "Pro prépare le document à publier et scanne vos pages."
+msgstr ""
+
+#: src/Compliance/Locked_Preview.php:36
+msgid "Pro prépare mentions légales, CGV, confidentialité et retours, à relire avant publication."
+msgstr ""
+
+#: src/Compliance/Locked_Preview.php:39
+msgid "Le format de vos factures n'est pas suivi."
+msgstr ""
+
+#: src/Compliance/Locked_Preview.php:40
+msgid "Le module Facturation émet des factures Factur-X avec une numérotation continue."
+msgstr ""
+
+#: src/Compliance/Locked_Preview.php:43
+msgid "Cette obligation n'est pas suivie."
+msgstr ""
+
+#: src/Compliance/Locked_Preview.php:54
+msgid "Aucun produit publié pour le moment."
+msgstr ""
+
+#. translators: %s: number of published products.
+#: src/Compliance/Locked_Preview.php:59
+#, php-format
+msgid "Informations de tri non suivies sur votre %s produit."
+msgid_plural "Informations de tri non suivies sur vos %s produits."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Compliance/Locked_Preview.php:76
+msgid "Aucune page publiée sur l'accessibilité."
+msgstr ""
+
+#. translators: %s: page title.
+#: src/Compliance/Locked_Preview.php:81
+#, php-format
+msgid "Page trouvée : « %s ». Son contenu n'est pas suivi."
+msgstr ""
+
+#: src/Compliance/Locked_Preview.php:91
+msgid "Aucune page de CGV publiée n'est choisie dans WooCommerce."
+msgstr ""
+
+#: src/Compliance/Locked_Preview.php:95
+msgid "Aucune page de confidentialité publiée n'est choisie dans WordPress."
+msgstr ""
+
+#. translators: %s: date.
+#: src/Compliance/Locked_Preview.php:100
+#, php-format
+msgid "CGV : dernière modification le %s."
+msgstr ""
+
+#: src/Compliance/Score_Calculator.php:129
+#: src/Compliance/Score_Calculator.php:143
+#: src/Compliance/Score_Calculator.php:156
+msgid "Environnement WooCommerce"
+msgstr ""
+
+#: src/Compliance/Score_Calculator.php:131
+msgid "WooCommerce est absent."
+msgstr ""
+
+#: src/Compliance/Score_Calculator.php:132
+msgid "Les modules e-commerce restent inactifs tant que WooCommerce n'est pas actif."
+msgstr ""
+
+#: src/Compliance/Score_Calculator.php:133
+msgid "Installer WooCommerce"
+msgstr ""
+
+#: src/Compliance/Score_Calculator.php:146
+msgid "La cible conseillée est WooCommerce 8.3 ou plus récente pour HPOS et les blocs modernes."
+msgstr ""
+
+#: src/Compliance/Score_Calculator.php:147
+msgid "Voir les extensions"
+msgstr ""
+
+#: src/Compliance/Score_Calculator.php:159
+msgid "La base technique est compatible avec les modules e-commerce."
+msgstr ""
+
+#: src/Compliance/Score_Calculator.php:170
+#: src/Compliance/Score_Calculator.php:185
+#: src/Compliance/Score_Calculator.php:202
+#: src/Compliance/Score_Calculator.php:216
+#: src/Modules/Omnibus/Module.php:55
+msgid "Omnibus - prix de référence 30 jours"
+msgstr ""
+
+#: src/Compliance/Score_Calculator.php:172
+msgid "Le module Omnibus est désactivé."
+msgstr ""
+
+#: src/Compliance/Score_Calculator.php:173
+msgid "Activez le module pour enregistrer l'historique des prix et afficher la mention réglementaire."
+msgstr ""
+
+#: src/Compliance/Score_Calculator.php:174
+#: src/Compliance/Score_Calculator.php:286
+#: src/Compliance/Score_Calculator.php:405
+#: src/Compliance/Score_Calculator.php:515
+#: src/Compliance/Score_Calculator.php:624
+msgid "Ouvrir les réglages"
+msgstr ""
+
+#: src/Compliance/Score_Calculator.php:187
+msgid "Le module Omnibus ne peut pas démarrer."
+msgstr ""
+
+#: src/Compliance/Score_Calculator.php:188
+#: src/Compliance/Score_Calculator.php:300
+msgid "Vérifiez que WooCommerce est actif et suffisamment récent."
+msgstr ""
+
+#: src/Compliance/Score_Calculator.php:189
+#: src/Compliance/Score_Calculator.php:301
+#: src/Compliance/Score_Calculator.php:421
+#: src/Compliance/Score_Calculator.php:531
+msgid "Voir les réglages"
+msgstr ""
+
+#: src/Compliance/Score_Calculator.php:204
+msgid "Le module est actif, mais aucun prix n'a encore été capturé."
+msgstr ""
+
+#: src/Compliance/Score_Calculator.php:205
+msgid "Sauvegardez un produit ou laissez tourner le snapshot initial Action Scheduler."
+msgstr ""
+
+#: src/Compliance/Score_Calculator.php:206
+#: src/Compliance/Score_Calculator.php:224
+msgid "Voir les produits"
+msgstr ""
+
+#. translators: %d: snapshot count.
+#: src/Compliance/Score_Calculator.php:220
+#, php-format
+msgid "%d capture de prix enregistrée."
+msgid_plural "%d captures de prix enregistrées."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Compliance/Score_Calculator.php:232
+msgid "Affichage automatique désactivé : la mention n'apparaît que là où vous insérez le shortcode ou le bloc."
+msgstr ""
+
+#: src/Compliance/Score_Calculator.php:238
+msgid "Aucun produit en promotion. La mention s'affichera automatiquement sur les prochains."
+msgstr ""
+
+#. translators: %s: number of products on sale.
+#: src/Compliance/Score_Calculator.php:243
+#, php-format
+msgid "Le prix le plus bas des 30 derniers jours s'affiche automatiquement sur %s produit en promotion."
+msgid_plural "Le prix le plus bas des 30 derniers jours s'affiche automatiquement sur vos %s produits en promotion."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Compliance/Score_Calculator.php:284
+msgid "Le module Infos avant achat est désactivé."
+msgstr ""
+
+#: src/Compliance/Score_Calculator.php:285
+msgid "Ce module couvre la rétractation, le formulaire type, les avis clients et les options payantes présélectionnées."
+msgstr ""
+
+#: src/Compliance/Score_Calculator.php:299
+msgid "Le module Infos avant achat ne peut pas démarrer."
+msgstr ""
+
+#: src/Compliance/Score_Calculator.php:338
+msgid "Encart rétractation disponible, scan options payantes non lancé."
+msgstr ""
+
+#: src/Compliance/Score_Calculator.php:339
+msgid "Lancez le diagnostic pour vérifier les variations par défaut potentiellement payantes."
+msgstr ""
+
+#: src/Compliance/Score_Calculator.php:340
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:358
+msgid "Lancer le diagnostic"
+msgstr ""
+
+#. translators: %d: finding count.
+#: src/Compliance/Score_Calculator.php:355
+#, php-format
+msgid "%d produit suspect détecté."
+msgid_plural "%d produits suspects détectés."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Compliance/Score_Calculator.php:358
+msgid "Vérifiez les variations par défaut plus chères que l'option la moins chère."
+msgstr ""
+
+#: src/Compliance/Score_Calculator.php:359
+#: src/Compliance/Score_Calculator.php:373
+msgid "Voir le diagnostic"
+msgstr ""
+
+#: src/Compliance/Score_Calculator.php:371
+msgid "Encart rétractation, avis clients et diagnostic options OK."
+msgstr ""
+
+#: src/Compliance/Score_Calculator.php:372
+msgid "Checkout classique, checkout blocs, formulaire type et mention avis sont disponibles. Aucun produit suspect dans le dernier scan."
+msgstr ""
+
+#: src/Compliance/Score_Calculator.php:385
+#: src/Compliance/Score_Calculator.php:401
+#: src/Compliance/Score_Calculator.php:417
+#: src/Compliance/Score_Calculator.php:435
+#: src/Compliance/Score_Calculator.php:450
+msgid "AGEC - informations produit"
+msgstr ""
+
+#: src/Compliance/Score_Calculator.php:387
+#: src/Compliance/Score_Calculator.php:497
+#: src/Compliance/Score_Calculator.php:635
+msgid "Fonctionnalité Pro verrouillée."
+msgstr ""
+
+#: src/Compliance/Score_Calculator.php:388
+msgid "Champs Triman, consignes de tri, indices et substances dangereuses."
+msgstr ""
+
+#: src/Compliance/Score_Calculator.php:389
+#: src/Compliance/Score_Calculator.php:499
+#: src/Compliance/Score_Calculator.php:636
+#: src/Compliance/Score_Calculator.php:711
+msgid "Configurer la licence"
+msgstr ""
+
+#: src/Compliance/Score_Calculator.php:403
+msgid "Le module AGEC est désactivé."
+msgstr ""
+
+#: src/Compliance/Score_Calculator.php:404
+msgid "Activez le module pour saisir et afficher les informations environnementales des produits concernés."
+msgstr ""
+
+#: src/Compliance/Score_Calculator.php:419
+msgid "Le module AGEC ne peut pas démarrer."
+msgstr ""
+
+#: src/Compliance/Score_Calculator.php:420
+msgid "Vérifiez que WooCommerce est actif, compatible et que la licence Pro est valide."
+msgstr ""
+
+#: src/Compliance/Score_Calculator.php:437
+msgid "Module actif, aucun produit renseigné."
+msgstr ""
+
+#: src/Compliance/Score_Calculator.php:438
+msgid "Ouvrez un produit puis complétez l'onglet Données produit > Conformité FR."
+msgstr ""
+
+#: src/Compliance/Score_Calculator.php:439
+#: src/Compliance/Score_Calculator.php:454
+msgid "Importer AGEC"
+msgstr ""
+
+#: src/Compliance/Score_Calculator.php:452
+msgid "Au moins un produit contient des données AGEC."
+msgstr ""
+
+#: src/Compliance/Score_Calculator.php:453
+msgid "Le bloc peut s'afficher automatiquement sur fiche produit, via shortcode ou via bloc Gutenberg."
+msgstr ""
+
+#: src/Compliance/Score_Calculator.php:498
+msgid "Déclaration d'accessibilité, mention de conformité et futur scan assisté."
+msgstr ""
+
+#: src/Compliance/Score_Calculator.php:513
+msgid "Le module Accessibilité est désactivé."
+msgstr ""
+
+#: src/Compliance/Score_Calculator.php:514
+msgid "Activez le module pour préparer la déclaration d'accessibilité."
+msgstr ""
+
+#: src/Compliance/Score_Calculator.php:529
+msgid "Le module Accessibilité ne peut pas démarrer."
+msgstr ""
+
+#: src/Compliance/Score_Calculator.php:530
+msgid "Vérifiez que la licence Pro est valide."
+msgstr ""
+
+#: src/Compliance/Score_Calculator.php:554
+msgid "Déclaration à configurer."
+msgstr ""
+
+#: src/Compliance/Score_Calculator.php:555
+msgid "Renseignez les informations d'audit puis générez la page de déclaration."
+msgstr ""
+
+#: src/Compliance/Score_Calculator.php:556
+#: src/Compliance/Score_Calculator.php:753
+msgid "Configurer"
+msgstr ""
+
+#: src/Compliance/Score_Calculator.php:570
+msgid "Déclaration générée, scan à lancer."
+msgstr ""
+
+#: src/Compliance/Score_Calculator.php:571
+msgid "Lancez le scan automatique pour obtenir une première liste de corrections prioritaires."
+msgstr ""
+
+#: src/Compliance/Score_Calculator.php:572
+msgid "Lancer le scan"
+msgstr ""
+
+#. translators: 1: issue count, 2: critical issue count.
+#: src/Compliance/Score_Calculator.php:591
+#, php-format
+msgid "Scan terminé : %1$d points détectés, dont %2$d critiques."
+msgstr ""
+
+#: src/Compliance/Score_Calculator.php:595
+msgid "Consultez les résultats du scan automatique et corrigez les points prioritaires. Un audit RGAA complet reste nécessaire pour valider la conformité."
+msgstr ""
+
+#: src/Compliance/Score_Calculator.php:596
+msgid "Voir les résultats"
+msgstr ""
+
+#: src/Compliance/Score_Calculator.php:609
+msgid "Déclaration générée et scan automatique sans signal prioritaire."
+msgstr ""
+
+#: src/Compliance/Score_Calculator.php:610
+msgid "Le scan automatique ne détecte pas de point prioritaire. Un audit RGAA complet reste nécessaire pour valider la conformité."
+msgstr ""
+
+#: src/Compliance/Score_Calculator.php:611
+msgid "Voir la déclaration"
+msgstr ""
+
+#: src/Compliance/Score_Calculator.php:623
+msgid "Modèles de mentions légales, CGV, confidentialité et retours, à relire avant publication."
+msgstr ""
+
+#: src/Compliance/Score_Calculator.php:649
+msgid "Le module Pages légales ne peut pas démarrer."
+msgstr ""
+
+#: src/Compliance/Score_Calculator.php:650
+msgid "Le module Pages légales est désactivé."
+msgstr ""
+
+#: src/Compliance/Score_Calculator.php:662
+msgid "Voir les pages"
+msgstr ""
+
+#. translators: 1: published pages, 2: total.
+#: src/Compliance/Score_Calculator.php:674
+#, php-format
+msgid "Pages légales en ligne : %1$d sur %2$d."
+msgstr ""
+
+#: src/Compliance/Score_Calculator.php:685
+msgid "Vos pages légales sont en ligne."
+msgstr ""
+
+#: src/Compliance/Score_Calculator.php:686
+msgid "Vos pages légales sont en ligne. Relisez-les quand votre activité ou un modèle change."
+msgstr ""
+
+#: src/Compliance/Score_Calculator.php:709
+msgid "Fonctionnalité du plan Facturation, verrouillée."
+msgstr ""
+
+#: src/Compliance/Score_Calculator.php:710
+msgid "Génération, validation et numérotation légale des factures Factur-X."
+msgstr ""
+
+#: src/Compliance/Score_Calculator.php:735
+msgid "Le plugin compagnon Facturation électronique n'est pas installé."
+msgstr ""
+
+#: src/Compliance/Score_Calculator.php:736
+msgid "Téléchargez-le depuis votre espace client puis activez-le en plus de ce plugin."
+msgstr ""
+
+#: src/Compliance/Score_Calculator.php:737
+msgid "Ouvrir mon compte"
+msgstr ""
+
+#: src/Compliance/Score_Calculator.php:751
+msgid "Numérotation légale à configurer."
+msgstr ""
+
+#: src/Compliance/Score_Calculator.php:752
+msgid "Réglez le préfixe et le compteur de départ avant la première émission de l'année."
+msgstr ""
+
+#. translators: %d: number of issued documents.
+#: src/Compliance/Score_Calculator.php:770
+#, php-format
+msgid "Numérotation configurée, %d document émis."
+msgid_plural "Numérotation configurée, %d documents émis."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Compliance/Score_Calculator.php:773
+msgid "Chaque facture et avoir Factur-X reste validé et numéroté avant émission."
+msgstr ""
+
+#: src/Compliance/Score_Calculator.php:774
+msgid "Voir les documents"
+msgstr ""
+
+#: src/Licensing/License_Manager.php:118
+msgid "Impossible de contacter l'API Facilitech pendant l'activation. Vérifiez votre connexion puis réessayez."
+msgstr ""
+
+#: src/Licensing/License_Manager.php:186
+msgid "Aucune clé de licence enregistrée."
+msgstr ""
+
+#: src/Licensing/License_Manager.php:198
+#: src/Licensing/License_Manager.php:204
+msgid "Impossible de contacter l'API Facilitech pour vérifier la licence. Le plugin utilisera le jeton local si disponible."
+msgstr ""
+
+#: src/Licensing/License_State.php:83
+msgid "Grâce temporaire"
+msgstr ""
+
+#: src/Licensing/License_State.php:87
+msgid "Valide"
+msgstr ""
+
+#: src/Licensing/License_State.php:88
+msgid "Invalide"
+msgstr ""
+
+#: src/Licensing/License_State.php:89
+msgid "Expirée"
+msgstr ""
+
+#: src/Licensing/License_State.php:90
+msgid "API injoignable"
+msgstr ""
+
+#: src/Licensing/License_State.php:91
+msgid "Désactivée"
+msgstr ""
+
+#: src/Licensing/License_State.php:92
+msgid "Limite de domaines atteinte"
+msgstr ""
+
+#: src/Licensing/License_State.php:93
+msgid "Inactive"
+msgstr ""
+
+#. translators: %d: product ID.
+#: src/Modules/Omnibus/Shortcodes.php:64
+#, php-format
+msgid "Aucun affichage Omnibus pour le produit #%d. Vérifiez que le produit existe, qu'il est en promotion et qu'un ancien prix a été capturé."
+msgstr ""
+
+#: src/Modules/Omnibus/Shortcodes.php:78
+msgid "Aucun produit cible. Utilisez par exemple [wccfr_prix_reference product_id=\"16\"]."
+msgstr ""
+
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:221
+msgid "Correction proposée : ne plus présélectionner d'option, car la moins chère n'est pas disponible."
+msgstr ""
+
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:227
+msgid "Correction proposée : présélectionner l'option la moins chère."
+msgstr ""
+
+#. translators: %s: option.
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:232
+#, php-format
+msgid "Correction proposée : présélectionner %s."
+msgstr ""
+
+#. translators: 1: product, 2: price of the preselected option, 3: price of the cheapest option.
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:253
+#, php-format
+msgid "« %1$s » présélectionne une option à %2$s, alors qu'une autre est à %3$s."
+msgstr ""
+
+#. translators: 1: product, 2: preselected option, 3: its price, 4: cheapest option, 5: its price.
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:262
+#, php-format
+msgid "« %1$s » présélectionne %2$s à %3$s, alors que %4$s est à %5$s."
+msgstr ""
+
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:280
+#: src/Modules/Precontractuel/Paid_Options_Scanner.php:292
+#: src/Modules/Precontractuel/Paid_Options_Scanner.php:309
+#: src/Modules/Precontractuel/Paid_Options_Scanner.php:342
+msgid "Aucune présélection"
+msgstr ""
+
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:336
+msgid "Périmètre : produits variables publiés, privés et brouillons"
+msgstr ""
+
+#. translators: %d: hour.
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:337
+#, php-format
+msgid "Diagnostic automatique chaque nuit à %dh00"
+msgstr ""
+
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:339
+msgid "Plugin d'options tiers ? Voir l'aide"
+msgstr ""
+
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:347
+msgid "Module actif"
+msgstr ""
+
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:347
+msgid "Module désactivé"
+msgstr ""
+
+#. translators: %s: date of the last scan.
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:351
+#, php-format
+msgid "dernier diagnostic %s"
+msgstr ""
+
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:355
+msgid "← Tableau de bord"
+msgstr ""
+
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:358
+msgid "Relancer maintenant"
+msgstr ""
+
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:383
+msgid "Lancez un premier diagnostic pour vérifier le prix de vos options."
+msgstr ""
+
+#. translators: %d: number of products to fix.
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:387
+#, php-format
+msgid "%d produit affiche un prix que le client n'obtient pas sans changer d'option."
+msgid_plural "%d produits affichent un prix que le client n'obtient pas sans changer d'option."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:391
+msgid "Aucun produit à corriger."
+msgstr ""
+
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:393
+msgid "Aucun écart de prix détecté sur vos produits variables."
+msgstr ""
+
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:398
+msgid "Produit conforme"
+msgid_plural "Produits conformes"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:399
+msgid "Ignoré volontairement"
+msgid_plural "Ignorés volontairement"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:404
+msgid "Infos avant achat · prix des options"
+msgstr ""
+
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:406
+msgid "Le prix affiché en premier doit être un prix que le client peut réellement obtenir sur la fiche produit."
+msgstr ""
+
+#. translators: %d: count.
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:426
+#, php-format
+msgid "À corriger (%d)"
+msgstr ""
+
+#. translators: %d: count.
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:428
+#, php-format
+msgid "Conformes (%d)"
+msgstr ""
+
+#. translators: %d: count.
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:430
+#, php-format
+msgid "Ignorés (%d)"
+msgstr ""
+
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:435
+msgid "Résultats"
+msgstr ""
+
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:437
+msgid "Filtrer les résultats"
+msgstr ""
+
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:472
+msgid "Aucun produit à corriger"
+msgstr ""
+
+#. translators: %s: product.
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:475
+#, php-format
+msgid "« %s » est marqué comme volontaire"
+msgstr ""
+
+#. translators: %s: product.
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:478
+#, php-format
+msgid "Correction appliquée sur « %s »"
+msgstr ""
+
+#. translators: %d: number of products.
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:483
+#, php-format
+msgid "Il reste %d produit à corriger."
+msgid_plural "Il reste %d produits à corriger."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: hour.
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:485
+#, php-format
+msgid "Le diagnostic est relancé chaque nuit à %dh00."
+msgstr ""
+
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:488
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:696
+msgid "L'option la moins chère n'est pas disponible : plus aucune option n'est présélectionnée."
+msgstr ""
+
+#. translators: %s: SKU or product id.
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:526
+#, php-format
+msgid "Réf. %s"
+msgstr ""
+
+#. translators: %d: number of variations.
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:530
+#, php-format
+msgid "%d variation"
+msgid_plural "%d variations"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:541
+msgid "voir la fiche"
+msgstr ""
+
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:548
+msgid "Prix annoncé en liste"
+msgstr ""
+
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:553
+msgid "Présélectionné sur la fiche"
+msgstr ""
+
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:558
+msgid "Écart"
+msgstr ""
+
+#. translators: %s: percentage.
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:560
+#, php-format
+msgid "soit +%s %%"
+msgstr ""
+
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:569
+msgid "Rien d'autre ne change sur le produit."
+msgstr ""
+
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:571
+msgid "Ce produit a changé depuis le diagnostic : relancez-le pour vérifier."
+msgstr ""
+
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:573
+msgid "Signalé par une autre extension."
+msgstr ""
+
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:578
+msgid "Ce n'est pas une anomalie"
+msgstr ""
+
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:580
+msgid "Corriger à la main"
+msgstr ""
+
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:584
+msgid "Appliquer la correction"
+msgstr ""
+
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:608
+msgid "Sans présélection"
+msgstr ""
+
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:609
+msgid "Conforme"
+msgstr ""
+
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:615
+msgid "Aucun produit variable contrôlé pour le moment."
+msgstr ""
+
+#. translators: %d: number of products.
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:618
+#, php-format
+msgid "et %d autre produit conforme"
+msgid_plural "et %d autres produits conformes"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:620
+msgid "Conforme : l'option présélectionnée n'est pas plus chère que le prix annoncé."
+msgstr ""
+
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:641
+msgid "Marqué comme volontaire"
+msgstr ""
+
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:642
+msgid "Ignoré"
+msgstr ""
+
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:643
+msgid "Signaler à nouveau"
+msgstr ""
+
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:650
+msgid "Aucun produit ignoré."
+msgstr ""
+
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:651
+msgid "Les produits ignorés ne sont plus signalés, sauf si leur présélection change."
+msgstr ""
+
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:664
+msgid "Pourquoi ce contrôle ?"
+msgstr ""
+
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:665
+msgid "Pratiques commerciales trompeuses · information sur les prix"
+msgstr ""
+
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:668
+msgid "Sur un produit à variations, WooCommerce affiche en liste le prix le plus bas. Si la fiche présélectionne une variation plus chère, le client arrive sur un prix qu'il ne peut pas obtenir sans changer d'option."
+msgstr ""
+
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:669
+msgid "Le contrôle ne juge pas votre politique tarifaire : une présélection haut de gamme reste possible si le prix affiché en liste est cohérent. Dans ce cas, marquez le produit « Ce n'est pas une anomalie »."
+msgstr ""
+
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:692
+msgid "Diagnostic terminé."
+msgstr ""
+
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:693
+msgid "Produit écarté du diagnostic."
+msgstr ""
+
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:694
+msgid "Produit réintégré au diagnostic."
+msgstr ""
+
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:695
+msgid "L'option la moins chère est maintenant présélectionnée."
+msgstr ""
+
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:697
+msgid "Ce produit a changé depuis le diagnostic : il n'y a plus rien à corriger."
+msgstr ""
+
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:698
+msgid "La correction n'a pas pu être appliquée."
+msgstr ""
+
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:699
+msgid "Correction annulée : la présélection précédente est rétablie."
+msgstr ""
+
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:700
+msgid "Le produit a été modifié depuis : la correction n'a pas été annulée."
+msgstr ""
+
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:701
+msgid "Il n'y a plus rien à annuler."
+msgstr ""
+
+#. translators: %s: time.
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:739
+#, php-format
+msgid "aujourd'hui à %s"
+msgstr ""
+
+#. translators: %s: time.
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:744
+#, php-format
+msgid "hier à %s"
+msgstr ""
+
+#. translators: %s: date and time.
+#: src/Modules/Precontractuel/Paid_Options_Admin.php:748
+#, php-format
+msgid "le %s"
+msgstr ""
+
+#: src/Modules/Precontractuel/Paid_Options_Scanner.php:277
+msgid "Une variation par défaut semble plus chère que l'option la moins chère."
+msgstr ""
+
+#: src/Modules/Precontractuel/Renderer.php:71
+msgid "Vous disposez en principe d'un délai de 14 jours pour exercer votre droit de rétractation après réception de votre commande, sauf exceptions légales applicables."
+msgstr ""
+
+#: src/Modules/Precontractuel/Renderer.php:74
+#: src/Modules/Precontractuel/Renderer.php:112
+msgid "Avant de valider votre commande, vérifiez les informations relatives au droit de rétractation. Le délai légal est en principe de 14 jours après réception, sauf exceptions applicables."
+msgstr ""
+
+#: src/Modules/Precontractuel/Renderer.php:114
+#: templates/precontractuel/retractation.php:21
+msgid "Télécharger le formulaire type de rétractation"
+msgstr ""
+
+#: src/Support/Formatting.php:46
+msgid "Jamais"
+msgstr ""
+
+#: src/Support/Formatting.php:82
+msgid "Tout inclus"
+msgstr ""
+
+#: src/Support/Formatting.php:83
+msgid "Agence"
+msgstr ""
+
+#. translators: %s: duration, such as "3 jours".
+#: src/Support/Formatting.php:111
+#, php-format
+msgid "dans %s"
+msgstr ""
+
+#. translators: %s: duration, such as "3 jours".
+#: src/Support/Formatting.php:113
+#, php-format
+msgid "il y a %s"
+msgstr ""
+
+#: src/Support/Product_Page_Positions.php:27
+msgid "Avant le titre"
+msgstr ""
+
+#: src/Support/Product_Page_Positions.php:28
+msgid "Après le titre"
+msgstr ""
+
+#: src/Support/Product_Page_Positions.php:29
+msgid "Après le prix"
+msgstr ""
+
+#: src/Support/Product_Page_Positions.php:30
+msgid "Après la description courte"
+msgstr ""
+
+#: src/Support/Product_Page_Positions.php:31
+msgid "Après le bouton d'achat"
+msgstr ""
+
+#: src/Support/Product_Page_Positions.php:32
+msgid "Après les métas produit"
+msgstr ""
+
+#: src/Support/Product_Page_Positions.php:33
+msgid "Avant les onglets produit"
+msgstr ""
+
+#: src/Support/Product_Page_Positions.php:34
+msgid "Après les onglets produit"
+msgstr ""
+
+#. translators: 1: current WooCommerce version, 2: minimum supported version.
+#: src/Support/WooCommerce.php:59
+#, php-format
+msgid "Version %1$s détectée, %2$s minimum conseillée"
+msgstr ""
+
+#. translators: %s: WooCommerce version.
+#: src/Support/WooCommerce.php:67
+#, php-format
+msgid "Actif, version %s"
+msgstr ""
+
+#: templates/omnibus/reference-price.php:23
+msgid "Prix le plus bas constaté sur les 30 derniers jours, selon variation :"
+msgstr ""
+
+#: templates/omnibus/reference-price.php:24
+msgid "Prix le plus bas constaté sur les 30 derniers jours :"
+msgstr ""
+
+#. translators: %d: discount percentage.
+#: templates/omnibus/reference-price.php:35
+#, php-format
+msgid "-%d %% par rapport au prix de référence"
+msgstr ""
+
+#: blocks/omnibus-reference-price/block.json
+msgctxt "block title"
+msgid "Prix de référence Omnibus"
+msgstr ""
+
+#: blocks/omnibus-reference-price/block.json
+msgctxt "block description"
+msgid "Affiche le prix le plus bas constaté sur les 30 derniers jours."
+msgstr ""
+
+#: blocks/omnibus-reference-price/block.json
+#: blocks/retractation/block.json
+#: blocks/review-verification/block.json
+msgctxt "block keyword"
+msgid "conformité fr"
+msgstr ""
+
+#: blocks/retractation/block.json
+msgctxt "block title"
+msgid "Droit de rétractation"
+msgstr ""
+
+#: blocks/retractation/block.json
+msgctxt "block description"
+msgid "Affiche l'encart de droit de rétractation et le lien vers le formulaire type."
+msgstr ""
+
+#: blocks/review-verification/block.json
+msgctxt "block title"
+msgid "Vérification des avis"
+msgstr ""
+
+#: blocks/review-verification/block.json
+msgctxt "block description"
+msgid "Affiche la méthode de vérification des avis clients."
+msgstr ""

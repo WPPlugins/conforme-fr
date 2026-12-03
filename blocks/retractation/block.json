@@ -1,0 +1,23 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "wccfr/retractation",
+  "version": "1.0.0",
+  "title": "Droit de rétractation",
+  "category": "widgets",
+  "icon": "media-document",
+  "description": "Affiche l'encart de droit de rétractation et le lien vers le formulaire type.",
+  "keywords": ["conformité fr"],
+  "textdomain": "conforme-fr",
+  "supports": {
+    "html": false
+  },
+  "attributes": {
+    "context": {
+      "type": "string",
+      "default": "generic"
+    }
+  },
+  "editorScript": "file:./index.js",
+  "style": "wccfr-front"
+}

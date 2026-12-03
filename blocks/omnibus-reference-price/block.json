@@ -1,0 +1,23 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "wccfr/omnibus-reference-price",
+  "version": "1.0.0",
+  "title": "Prix de référence Omnibus",
+  "category": "widgets",
+  "icon": "chart-line",
+  "description": "Affiche le prix le plus bas constaté sur les 30 derniers jours.",
+  "keywords": ["conformité fr"],
+  "textdomain": "conforme-fr",
+  "supports": {
+    "html": false
+  },
+  "attributes": {
+    "productId": {
+      "type": "number",
+      "default": 0
+    }
+  },
+  "editorScript": "file:./index.js",
+  "style": "wccfr-front"
+}

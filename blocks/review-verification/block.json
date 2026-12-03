@@ -1,0 +1,17 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "wccfr/review-verification",
+  "version": "1.0.0",
+  "title": "Vérification des avis",
+  "category": "widgets",
+  "icon": "star-filled",
+  "description": "Affiche la méthode de vérification des avis clients.",
+  "keywords": ["conformité fr"],
+  "textdomain": "conforme-fr",
+  "supports": {
+    "html": false
+  },
+  "editorScript": "file:./index.js",
+  "style": "wccfr-front"
+}
