@@ -500,7 +500,7 @@ final class Score_Calculator {
 					'title'        => __( 'AGEC - informations produit', 'conforme-fr' ),
 					'status'       => Compliance_Item::STATUS_WARNING,
 					'summary'      => __( 'Module actif, aucun produit renseigné.', 'conforme-fr' ),
-					'details'      => __( 'Ouvrez un produit puis complétez l\'onglet Données produit > Conformité FR.', 'conforme-fr' ),
+					'details'      => __( 'Ouvrez un produit puis complétez l\'onglet Données produit > Conforme FR.', 'conforme-fr' ),
 					'action_label' => __( 'Importer AGEC', 'conforme-fr' ),
 					'action_url'   => admin_url( 'admin.php?page=wccfr-agec' ),
 					'is_pro'       => true,

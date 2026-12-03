@@ -4,7 +4,7 @@ Tags: woocommerce, france, omnibus, compliance, withdrawal
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 8.1
-Stable tag: 1.0.2
+Stable tag: 1.0.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -41,7 +41,7 @@ Conforme FR helps you display information required by law. It does not replace l
 
 1. Install and activate WooCommerce.
 2. In WordPress, go to Plugins > Add New, search for "Conforme FR", then install and activate it.
-3. Open the "Conformité FR" menu: the dashboard lists what to set up.
+3. Open the "Conforme FR" menu: the dashboard lists what to set up.
 
 == Frequently Asked Questions ==
 
@@ -79,6 +79,10 @@ This plugin connects to the Facilitech licensing service (https://api.facilitech
 The service is provided by Facilitech: [terms of sale](https://conforme-wp.fr/cgv), [privacy policy](https://conforme-wp.fr/confidentialite).
 
 == Changelog ==
+
+= 1.0.3 =
+
+* The admin menu and page headers are named after the plugin, "Conforme FR" (formerly "Conformité FR"). The paid companion plugins are now called Conforme FR Pro and Conforme FR – Facturation électronique.
 
 = 1.0.2 =
 

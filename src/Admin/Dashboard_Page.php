@@ -106,7 +106,7 @@ final class Dashboard_Page {
 		$todo_count    = $this->count_todo_rows( $todo_items, $findings );
 		?>
 		<div class="wrap wccfr-admin wccfr-ui wccfr-ui-dashboard">
-			<?php Page_Header::render( __( 'Conformité FR', 'conforme-fr' ), '', $license_state ); ?>
+			<?php Page_Header::render( __( 'Conforme FR', 'conforme-fr' ), '', $license_state ); ?>
 			<?php $this->paid_options->render_notice(); ?>
 			<?php $this->render_intro(); ?>
 			<?php $this->render_hero( $this->score_calculator->get_score( $items ), $obligations, $todo_items, $todo_count, $license_state ); ?>
@@ -462,7 +462,7 @@ final class Dashboard_Page {
 		?>
 		<footer class="wccfr-ui-footer">
 			<span><?php echo esc_html( 'WooCommerce ' . ( '' !== $version ? $version : $this->woocommerce->get_status_label() ) ); ?></span>
-			<span><?php echo esc_html( sprintf( /* translators: %s: version. */ __( 'Conformité FR %s', 'conforme-fr' ), WCCFR_VERSION ) ); ?></span>
+			<span><?php echo esc_html( sprintf( /* translators: %s: version. */ __( 'Conforme FR %s', 'conforme-fr' ), WCCFR_VERSION ) ); ?></span>
 			<span class="wccfr-ui-header__spacer"></span>
 			<a href="<?php echo esc_url( admin_url( 'admin.php?page=wccfr-help' ) ); ?>"><?php esc_html_e( 'Shortcodes', 'conforme-fr' ); ?></a>
 			<a href="<?php echo esc_url( admin_url( 'admin.php?page=wccfr-help' ) ); ?>"><?php esc_html_e( 'Aide et support', 'conforme-fr' ); ?></a>

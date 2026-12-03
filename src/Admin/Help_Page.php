@@ -49,7 +49,7 @@ final class Help_Page {
 			<p class="wccfr-ui-card wccfr-ui-none" data-wccfr-search-empty hidden role="status"><?php esc_html_e( 'Aucun résultat. Essayez un autre mot, ou écrivez au support.', 'conforme-fr' ); ?></p>
 			<?php $this->render_support(); ?>
 			<footer class="wccfr-ui-footer">
-				<span><?php echo esc_html( sprintf( /* translators: %s: version. */ __( 'Conformité FR %s', 'conforme-fr' ), WCCFR_VERSION ) ); ?></span>
+				<span><?php echo esc_html( sprintf( /* translators: %s: version. */ __( 'Conforme FR %s', 'conforme-fr' ), WCCFR_VERSION ) ); ?></span>
 				<span class="wccfr-ui-header__spacer"></span>
 				<a href="<?php echo esc_url( admin_url( 'admin.php?page=wccfr-settings' ) ); ?>"><?php esc_html_e( 'Réglages', 'conforme-fr' ); ?></a>
 				<a href="<?php echo esc_url( WCCFR_FAQ_URL ); ?>" target="_blank" rel="noopener noreferrer"><?php esc_html_e( 'Toutes les questions fréquentes', 'conforme-fr' ); ?></a>
@@ -93,7 +93,7 @@ final class Help_Page {
 			</a>
 			<a class="wccfr-ui-card wccfr-ui-start" href="#blocs">
 				<span class="wccfr-ui-start__icon is-blocks" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"></rect><rect x="14" y="3" width="7" height="7" rx="1.5"></rect><rect x="3" y="14" width="7" height="7" rx="1.5"></rect><rect x="14" y="14" width="7" height="7" rx="1.5"></rect></svg></span>
-				<span><strong><?php esc_html_e( 'Éditeur de blocs', 'conforme-fr' ); ?></strong><span><?php esc_html_e( 'Ajoutez les blocs Conformité FR depuis l\'inserteur.', 'conforme-fr' ); ?></span></span>
+				<span><strong><?php esc_html_e( 'Éditeur de blocs', 'conforme-fr' ); ?></strong><span><?php esc_html_e( 'Ajoutez les blocs Conforme FR depuis l\'inserteur.', 'conforme-fr' ); ?></span></span>
 			</a>
 			<a class="wccfr-ui-card wccfr-ui-start" href="#shortcodes">
 				<span class="wccfr-ui-start__icon is-builder" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 4h16v16H4z"></path><path d="M9 8v8M13 8h4M13 12h4M13 16h4"></path></svg></span>
@@ -324,8 +324,8 @@ final class Help_Page {
 		);
 
 		$lines = array(
-			'Conformité FR'     => WCCFR_VERSION,
-			'Conformité FR Pro' => defined( 'WCCFR_PRO_VERSION' ) ? WCCFR_PRO_VERSION : __( 'non installé', 'conforme-fr' ),
+			'Conforme FR'       => WCCFR_VERSION,
+			'Conforme FR Pro'   => defined( 'WCCFR_PRO_VERSION' ) ? WCCFR_PRO_VERSION : __( 'non installé', 'conforme-fr' ),
 			'Facturation'       => defined( 'WCCFR_FACTURIO_VERSION' ) ? WCCFR_FACTURIO_VERSION : __( 'non installé', 'conforme-fr' ),
 			'WordPress'         => get_bloginfo( 'version' ),
 			'WooCommerce'       => defined( 'WC_VERSION' ) ? WC_VERSION : __( 'non installé', 'conforme-fr' ),

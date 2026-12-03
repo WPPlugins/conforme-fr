@@ -49,8 +49,8 @@ final class Admin_Menu {
 		$capability = $this->capabilities->manage_plugin();
 
 		add_menu_page(
-			__( 'Conformité FR', 'conforme-fr' ),
-			__( 'Conformité FR', 'conforme-fr' ),
+			__( 'Conforme FR', 'conforme-fr' ),
+			__( 'Conforme FR', 'conforme-fr' ),
 			$capability,
 			'wccfr',
 			array( $this->dashboard_page, 'render' ),
