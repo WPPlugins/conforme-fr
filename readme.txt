@@ -4,7 +4,7 @@ Tags: woocommerce, france, omnibus, compliance, withdrawal
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 8.1
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -79,6 +79,10 @@ This plugin connects to the Facilitech licensing service (https://api.facilitech
 The service is provided by Facilitech: [terms of sale](https://conforme-wp.fr/cgv), [privacy policy](https://conforme-wp.fr/confidentialite).
 
 == Changelog ==
+
+= 1.0.1 =
+
+* Settings: the advanced section is gone. Checking or deactivating the license now sits in the License card, and deactivation asks for confirmation.
 
 = 1.0.0 =
 

@@ -167,7 +167,6 @@ final class Settings_Page {
 					<a href="#wccfr-license" class="is-active"><?php esc_html_e( 'Licence', 'conforme-fr' ); ?> <span class="<?php echo esc_attr( 'wccfr-ui-dot ' . ( $has_license ? 'is-ok' : 'is-off' ) ); ?>" aria-hidden="true"></span></a>
 					<a href="#wccfr-modules"><?php esc_html_e( 'Modules', 'conforme-fr' ); ?> <span data-wccfr-module-count><?php echo esc_html( $enabled_count . '/' . count( $modules ) ); ?></span></a>
 					<a href="#wccfr-mentions"><?php esc_html_e( 'Mentions boutique', 'conforme-fr' ); ?></a>
-					<a href="#wccfr-system"><?php esc_html_e( 'Avancé', 'conforme-fr' ); ?></a>
 					<a href="#wccfr-danger" class="is-danger"><?php esc_html_e( 'Zone sensible', 'conforme-fr' ); ?></a>
 				</nav>
 
@@ -178,7 +177,6 @@ final class Settings_Page {
 						<?php settings_fields( 'wccfr_settings' ); ?>
 						<?php $this->render_modules_section( $modules ); ?>
 						<?php $this->render_mentions_section( $settings ); ?>
-						<?php $this->render_system_section( $settings, $license_state ); ?>
 						<?php $this->render_danger_section( $settings ); ?>
 
 						<div class="wccfr-ui-savebar">
@@ -191,12 +189,12 @@ final class Settings_Page {
 						</div>
 					</form>
 
-					<?php // Submitted by buttons of the "Avancé" section: a form cannot hold another one. ?>
+					<?php // Submitted by buttons of the License card: a form cannot hold another one. ?>
 					<form id="wccfr-validate-license" method="post" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>">
 						<input type="hidden" name="action" value="wccfr_validate_license">
 						<?php wp_nonce_field( 'wccfr_validate_license' ); ?>
 					</form>
-					<form id="wccfr-deactivate-license" method="post" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>">
+					<form id="wccfr-deactivate-license" method="post" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>" data-wccfr-confirm="<?php esc_attr_e( 'Désactiver la licence sur ce site ? Les modules payants s\'y arrêteront et l\'emplacement sera libéré.', 'conforme-fr' ); ?>">
 						<input type="hidden" name="action" value="wccfr_deactivate_license">
 						<?php wp_nonce_field( 'wccfr_deactivate_license' ); ?>
 					</form>
@@ -273,10 +271,14 @@ final class Settings_Page {
 			<?php endif; ?>
 
 			<?php if ( $has_key ) : ?>
-				<details class="wccfr-ui-change-key">
-					<summary class="wccfr-ui-btn wccfr-ui-btn--outline"><?php esc_html_e( 'Changer de clé', 'conforme-fr' ); ?></summary>
-					<?php $this->render_license_form( $settings ); ?>
-				</details>
+				<div class="wccfr-ui-license-actions">
+					<details class="wccfr-ui-change-key">
+						<summary class="wccfr-ui-btn wccfr-ui-btn--outline"><?php esc_html_e( 'Changer de clé', 'conforme-fr' ); ?></summary>
+						<?php $this->render_license_form( $settings ); ?>
+					</details>
+					<button type="submit" form="wccfr-validate-license" class="wccfr-ui-btn wccfr-ui-btn--outline"><?php esc_html_e( 'Vérifier maintenant', 'conforme-fr' ); ?></button>
+					<button type="submit" form="wccfr-deactivate-license" class="wccfr-ui-btn wccfr-ui-btn--text"><?php esc_html_e( 'Désactiver sur ce site', 'conforme-fr' ); ?></button>
+				</div>
 			<?php else : ?>
 				<?php $this->render_license_form( $settings ); ?>
 			<?php endif; ?>
@@ -465,49 +467,6 @@ final class Settings_Page {
 	}
 
 	/**
-	 * @param array<string, mixed> $settings      Plugin settings.
-	 * @param License_State        $license_state Current license.
-	 */
-	private function render_system_section( array $settings, License_State $license_state ): void {
-		?>
-		<section id="wccfr-system" class="wccfr-ui-card wccfr-ui-panel wccfr-ui-panel--tight">
-			<details class="wccfr-ui-advanced">
-				<summary>
-					<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M9 6l6 6-6 6"></path></svg>
-					<strong><?php esc_html_e( 'Paramètres avancés', 'conforme-fr' ); ?></strong>
-					<span><?php esc_html_e( 'À modifier uniquement à la demande du support', 'conforme-fr' ); ?></span>
-				</summary>
-				<div class="wccfr-ui-advanced__body">
-					<label class="wccfr-ui-field" for="wccfr-api-base-url">
-						<?php esc_html_e( 'URL de l\'API', 'conforme-fr' ); ?>
-						<input id="wccfr-api-base-url" type="url" name="wccfr_settings[api_base_url]" value="<?php echo esc_attr( $this->get_api_base_url( $settings ) ); ?>">
-					</label>
-
-					<dl class="wccfr-ui-diag" id="wccfr-diagnostic">
-						<div><dt><?php esc_html_e( 'Version du plugin', 'conforme-fr' ); ?></dt><dd><?php echo esc_html( WCCFR_VERSION ); ?></dd></div>
-						<div><dt><?php esc_html_e( 'Domaine', 'conforme-fr' ); ?></dt><dd><?php echo esc_html( $this->license_manager->get_current_domain() ); ?></dd></div>
-						<div><dt><?php esc_html_e( 'Licence', 'conforme-fr' ); ?></dt><dd><?php echo esc_html( $license_state->get_status_label() ); ?></dd></div>
-						<div><dt><?php esc_html_e( 'Dernière vérification', 'conforme-fr' ); ?></dt><dd><?php echo esc_html( Formatting::timestamp( $license_state->get_last_checked_at() ) ); ?></dd></div>
-						<div><dt><?php esc_html_e( 'Réponse de l\'API', 'conforme-fr' ); ?></dt><dd><?php echo esc_html( '' !== $license_state->get_message() ? $license_state->get_message() : '—' ); ?></dd></div>
-						<div><dt><?php esc_html_e( 'Jeton local', 'conforme-fr' ); ?></dt><dd><?php echo esc_html( $this->get_token_status_label( $license_state ) ); ?></dd></div>
-						<div><dt><?php esc_html_e( 'Vérification hors-ligne', 'conforme-fr' ); ?></dt><dd><?php echo esc_html( $this->get_offline_status_label( $license_state ) ); ?></dd></div>
-						<div><dt><?php esc_html_e( 'Droits', 'conforme-fr' ); ?></dt><dd><?php echo esc_html( array() !== $license_state->get_features() ? implode( ', ', $license_state->get_features() ) : __( 'Aucun', 'conforme-fr' ) ); ?></dd></div>
-					</dl>
-
-					<div class="wccfr-ui-advanced__actions">
-						<button type="button" class="wccfr-ui-btn wccfr-ui-btn--outline" data-wccfr-copy-diagnostic="#wccfr-diagnostic"><?php esc_html_e( 'Copier les infos pour le support', 'conforme-fr' ); ?></button>
-						<?php if ( '' !== $this->license_manager->get_license_key() ) : ?>
-							<button type="submit" form="wccfr-validate-license" class="wccfr-ui-btn wccfr-ui-btn--outline"><?php esc_html_e( 'Vérifier la licence maintenant', 'conforme-fr' ); ?></button>
-							<button type="submit" form="wccfr-deactivate-license" class="wccfr-ui-btn wccfr-ui-btn--outline"><?php esc_html_e( 'Désactiver sur ce domaine', 'conforme-fr' ); ?></button>
-						<?php endif; ?>
-					</div>
-				</div>
-			</details>
-		</section>
-		<?php
-	}
-
-	/**
 	 * @param array<string, mixed> $settings Plugin settings.
 	 */
 	private function render_danger_section( array $settings ): void {
@@ -684,26 +643,6 @@ final class Settings_Page {
 	 */
 	private function get_api_base_url( array $settings ): string {
 		return (string) ( $settings['api_base_url'] ?? WCCFR_API_BASE_URL );
-	}
-
-	private function get_token_status_label( License_State $license_state ): string {
-		if ( ! $license_state->has_license_token() ) {
-			return __( 'Absent', 'conforme-fr' );
-		}
-
-		return $license_state->is_token_time_valid()
-			? __( 'Présent et non expiré', 'conforme-fr' )
-			: __( 'Présent mais expiré', 'conforme-fr' );
-	}
-
-	private function get_offline_status_label( License_State $license_state ): string {
-		if ( ! $license_state->has_public_key() ) {
-			return __( 'Clé publique absente', 'conforme-fr' );
-		}
-
-		return $this->license_manager->has_valid_offline_token( $license_state )
-			? __( 'Signature valide', 'conforme-fr' )
-			: __( 'Signature invalide ou jeton expiré', 'conforme-fr' );
 	}
 
 	/**

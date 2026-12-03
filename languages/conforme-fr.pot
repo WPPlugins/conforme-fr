@@ -2,14 +2,14 @@
 # This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Conforme FR – French Compliance for WooCommerce 1.0.0\n"
+"Project-Id-Version: Conforme FR – French Compliance for WooCommerce 1.0.1\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/conforme-fr\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-02T15:29:40+00:00\n"
+"POT-Creation-Date: 2026-12-03T11:40:35+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: conforme-fr\n"
@@ -39,12 +39,6 @@ msgstr ""
 msgid "https://facilitech.fr/"
 msgstr ""
 
-#. translators: 1: plugin name, 2: minimum PHP version, 3: current PHP version.
-#: conforme-fr.php:47
-#, php-format
-msgid "%1$s nécessite PHP %2$s minimum. Version actuelle : %3$s."
-msgstr ""
-
 #: src/Admin/Admin_Menu.php:52
 #: src/Admin/Admin_Menu.php:53
 #: src/Admin/Dashboard_Page.php:109
@@ -59,7 +53,7 @@ msgstr ""
 #: src/Admin/Admin_Menu.php:72
 #: src/Admin/Admin_Menu.php:73
 #: src/Admin/Dashboard_Page.php:342
-#: src/Admin/Settings_Page.php:603
+#: src/Admin/Settings_Page.php:562
 #: src/Compliance/Score_Calculator.php:282
 #: src/Compliance/Score_Calculator.php:297
 #: src/Compliance/Score_Calculator.php:336
@@ -393,7 +387,7 @@ msgstr ""
 
 #: src/Admin/Dashboard_Page.php:583
 #: src/Admin/Dashboard_Page.php:598
-#: src/Admin/Settings_Page.php:575
+#: src/Admin/Settings_Page.php:534
 msgid "Facturation"
 msgstr ""
 
@@ -401,8 +395,8 @@ msgstr ""
 #: src/Admin/Help_Page.php:110
 #: src/Admin/Help_Page.php:136
 #: src/Admin/Help_Page.php:158
-#: src/Admin/Settings_Page.php:373
-#: src/Admin/Settings_Page.php:575
+#: src/Admin/Settings_Page.php:375
+#: src/Admin/Settings_Page.php:534
 #: src/Compliance/Compliance_Item.php:69
 #: src/Support/Formatting.php:80
 msgid "Pro"
@@ -425,7 +419,7 @@ msgid "Accessibilité"
 msgstr ""
 
 #: src/Admin/Dashboard_Page.php:597
-#: src/Admin/Settings_Page.php:615
+#: src/Admin/Settings_Page.php:574
 #: src/Compliance/Score_Calculator.php:622
 msgid "Pages légales"
 msgstr ""
@@ -521,7 +515,7 @@ msgstr ""
 #. translators: %s: license plan.
 #: src/Admin/Help_Page.php:136
 #: src/Admin/Page_Header.php:44
-#: src/Admin/Settings_Page.php:583
+#: src/Admin/Settings_Page.php:542
 #: src/Support/Formatting.php:84
 msgid "Gratuit"
 msgstr ""
@@ -599,12 +593,12 @@ msgid "Mention compacte d'accessibilité."
 msgstr ""
 
 #: src/Admin/Help_Page.php:257
-#: src/Admin/Settings_Page.php:633
+#: src/Admin/Settings_Page.php:592
 msgid "Prix de référence Omnibus"
 msgstr ""
 
 #: src/Admin/Help_Page.php:261
-#: src/Admin/Settings_Page.php:642
+#: src/Admin/Settings_Page.php:601
 #: src/Modules/Precontractuel/Renderer.php:70
 #: src/Modules/Precontractuel/Renderer.php:111
 msgid "Droit de rétractation"
@@ -707,13 +701,12 @@ msgid "Sections des réglages"
 msgstr ""
 
 #: src/Admin/Settings_Page.php:167
-#: src/Admin/Settings_Page.php:223
-#: src/Admin/Settings_Page.php:489
+#: src/Admin/Settings_Page.php:221
 msgid "Licence"
 msgstr ""
 
 #: src/Admin/Settings_Page.php:168
-#: src/Admin/Settings_Page.php:316
+#: src/Admin/Settings_Page.php:318
 msgid "Modules"
 msgstr ""
 
@@ -722,278 +715,230 @@ msgid "Mentions boutique"
 msgstr ""
 
 #: src/Admin/Settings_Page.php:170
-msgid "Avancé"
-msgstr ""
-
-#: src/Admin/Settings_Page.php:171
-#: src/Admin/Settings_Page.php:518
+#: src/Admin/Settings_Page.php:477
 msgid "Zone sensible"
 msgstr ""
 
-#: src/Admin/Settings_Page.php:186
+#: src/Admin/Settings_Page.php:184
 msgid "Modifications non enregistrées"
 msgstr ""
 
-#: src/Admin/Settings_Page.php:187
+#: src/Admin/Settings_Page.php:185
 msgid "✓ Tout est enregistré"
 msgstr ""
 
-#: src/Admin/Settings_Page.php:189
+#: src/Admin/Settings_Page.php:187
 #: src/Modules/Precontractuel/Paid_Options_Admin.php:498
 msgid "Annuler"
 msgstr ""
 
-#: src/Admin/Settings_Page.php:190
+#: src/Admin/Settings_Page.php:188
 msgid "Enregistrer"
 msgstr ""
 
-#: src/Admin/Settings_Page.php:228
+#: src/Admin/Settings_Page.php:197
+msgid "Désactiver la licence sur ce site ? Les modules payants s'y arrêteront et l'emplacement sera libéré."
+msgstr ""
+
+#: src/Admin/Settings_Page.php:226
 msgid "Cette boutique est connectée à votre compte. Vérifiée automatiquement chaque jour."
 msgstr ""
 
-#: src/Admin/Settings_Page.php:229
+#: src/Admin/Settings_Page.php:227
 msgid "Les modules gratuits fonctionnent sans licence. Une clé débloque les modules payants de votre formule."
 msgstr ""
 
-#: src/Admin/Settings_Page.php:235
+#: src/Admin/Settings_Page.php:233
 msgid "Active"
 msgstr ""
 
-#: src/Admin/Settings_Page.php:241
+#: src/Admin/Settings_Page.php:239
 msgid "Formule"
 msgstr ""
 
-#: src/Admin/Settings_Page.php:242
+#: src/Admin/Settings_Page.php:240
 msgid "Renouvellement"
 msgstr ""
 
-#: src/Admin/Settings_Page.php:242
+#: src/Admin/Settings_Page.php:240
 msgid "Non renseigné"
 msgstr ""
 
-#: src/Admin/Settings_Page.php:244
+#: src/Admin/Settings_Page.php:242
 msgid "Sites activés"
 msgstr ""
 
 #. translators: 1: activated sites, 2: maximum.
-#: src/Admin/Settings_Page.php:250
+#: src/Admin/Settings_Page.php:248
 #, php-format
 msgid "%1$d sur %2$d"
 msgstr ""
 
-#: src/Admin/Settings_Page.php:251
+#: src/Admin/Settings_Page.php:249
 msgid "Non applicable"
 msgstr ""
 
 #. translators: %s: masked license key.
-#: src/Admin/Settings_Page.php:269
+#: src/Admin/Settings_Page.php:267
 #, php-format
 msgid "Clé : %s"
 msgstr ""
 
-#: src/Admin/Settings_Page.php:271
+#: src/Admin/Settings_Page.php:269
 msgid "Gérer l'abonnement →"
 msgstr ""
 
-#: src/Admin/Settings_Page.php:277
+#: src/Admin/Settings_Page.php:276
 msgid "Changer de clé"
 msgstr ""
 
-#: src/Admin/Settings_Page.php:298
+#: src/Admin/Settings_Page.php:279
+msgid "Vérifier maintenant"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:280
+msgid "Désactiver sur ce site"
+msgstr ""
+
+#: src/Admin/Settings_Page.php:300
 msgid "Clé de licence"
 msgstr ""
 
-#: src/Admin/Settings_Page.php:301
+#: src/Admin/Settings_Page.php:303
 msgid "Activer"
 msgstr ""
 
-#: src/Admin/Settings_Page.php:303
+#: src/Admin/Settings_Page.php:305
 msgid "Elle figure dans l'email de confirmation et dans"
 msgstr ""
 
-#: src/Admin/Settings_Page.php:303
+#: src/Admin/Settings_Page.php:305
 msgid "votre espace client"
 msgstr ""
 
-#: src/Admin/Settings_Page.php:317
+#: src/Admin/Settings_Page.php:319
 msgid "Activez seulement ce dont votre boutique a besoin. Un module désactivé n'affiche plus rien sur la boutique et garde ses réglages."
 msgstr ""
 
-#: src/Admin/Settings_Page.php:359
+#: src/Admin/Settings_Page.php:361
 msgid "Mentions sur la boutique"
 msgstr ""
 
-#: src/Admin/Settings_Page.php:360
+#: src/Admin/Settings_Page.php:362
 msgid "Choisissez où chaque mention apparaît sur la fiche produit. L'aperçu se met à jour en direct."
 msgstr ""
 
-#: src/Admin/Settings_Page.php:381
+#: src/Admin/Settings_Page.php:383
 msgid "Afficher aussi lors du paiement"
 msgstr ""
 
-#: src/Admin/Settings_Page.php:385
+#: src/Admin/Settings_Page.php:387
 msgid "Modifier le texte affiché"
 msgstr ""
 
-#: src/Admin/Settings_Page.php:386
+#: src/Admin/Settings_Page.php:388
 msgid "Texte sur la vérification des avis"
 msgstr ""
 
-#: src/Admin/Settings_Page.php:391
+#: src/Admin/Settings_Page.php:393
 msgid "Position"
 msgstr ""
 
-#: src/Admin/Settings_Page.php:405
+#: src/Admin/Settings_Page.php:407
 msgid "Insertion manuelle possible avec les shortcodes"
 msgstr ""
 
-#: src/Admin/Settings_Page.php:407
+#: src/Admin/Settings_Page.php:409
 msgid "tous les shortcodes"
 msgstr ""
 
-#: src/Admin/Settings_Page.php:444
+#: src/Admin/Settings_Page.php:446
 msgid "Aperçu de la fiche produit"
 msgstr ""
 
-#: src/Admin/Settings_Page.php:445
+#: src/Admin/Settings_Page.php:447
 msgid "Aperçu fiche produit"
 msgstr ""
 
-#: src/Admin/Settings_Page.php:445
+#: src/Admin/Settings_Page.php:447
 msgid "Exemple"
 msgstr ""
 
-#: src/Admin/Settings_Page.php:449
+#: src/Admin/Settings_Page.php:451
 msgid "Sweat Bio"
 msgstr ""
 
-#: src/Admin/Settings_Page.php:453
+#: src/Admin/Settings_Page.php:455
 msgid "Description courte du produit."
 msgstr ""
 
-#: src/Admin/Settings_Page.php:455
+#: src/Admin/Settings_Page.php:457
 msgid "Ajouter au panier"
 msgstr ""
 
-#: src/Admin/Settings_Page.php:457
+#: src/Admin/Settings_Page.php:459
 msgid "UGS : SB-01 · Catégorie : Sweats"
 msgstr ""
 
-#: src/Admin/Settings_Page.php:460
+#: src/Admin/Settings_Page.php:462
 msgid "Description"
 msgstr ""
 
-#: src/Admin/Settings_Page.php:460
+#: src/Admin/Settings_Page.php:462
 msgid "Avis"
 msgstr ""
 
-#: src/Admin/Settings_Page.php:477
-msgid "Paramètres avancés"
-msgstr ""
-
 #: src/Admin/Settings_Page.php:478
-msgid "À modifier uniquement à la demande du support"
-msgstr ""
-
-#: src/Admin/Settings_Page.php:482
-msgid "URL de l'API"
-msgstr ""
-
-#: src/Admin/Settings_Page.php:487
-msgid "Version du plugin"
-msgstr ""
-
-#: src/Admin/Settings_Page.php:488
-msgid "Domaine"
-msgstr ""
-
-#: src/Admin/Settings_Page.php:490
-msgid "Dernière vérification"
-msgstr ""
-
-#: src/Admin/Settings_Page.php:491
-msgid "Réponse de l'API"
-msgstr ""
-
-#: src/Admin/Settings_Page.php:492
-msgid "Jeton local"
-msgstr ""
-
-#: src/Admin/Settings_Page.php:493
-msgid "Vérification hors-ligne"
-msgstr ""
-
-#: src/Admin/Settings_Page.php:494
-msgid "Droits"
-msgstr ""
-
-#: src/Admin/Settings_Page.php:494
-msgid "Aucun"
-msgstr ""
-
-#: src/Admin/Settings_Page.php:498
-msgid "Copier les infos pour le support"
-msgstr ""
-
-#: src/Admin/Settings_Page.php:500
-msgid "Vérifier la licence maintenant"
-msgstr ""
-
-#: src/Admin/Settings_Page.php:501
-msgid "Désactiver sur ce domaine"
-msgstr ""
-
-#: src/Admin/Settings_Page.php:519
 msgid "Par défaut, vos réglages et l'historique des prix sont conservés si vous désinstallez le plugin. L'historique des prix de référence ne peut pas être reconstitué une fois supprimé."
 msgstr ""
 
-#: src/Admin/Settings_Page.php:522
+#: src/Admin/Settings_Page.php:481
 msgid "Supprimer les données à la désinstallation…"
 msgstr ""
 
-#: src/Admin/Settings_Page.php:525
+#: src/Admin/Settings_Page.php:484
 msgid "Oui, supprimer définitivement les réglages et l'historique des prix quand le plugin sera désinstallé."
 msgstr ""
 
-#: src/Admin/Settings_Page.php:570
+#: src/Admin/Settings_Page.php:529
 msgid "Plugin compagnon non installé."
 msgstr ""
 
-#: src/Admin/Settings_Page.php:572
+#: src/Admin/Settings_Page.php:531
 msgid "Nécessite WooCommerce."
 msgstr ""
 
-#: src/Admin/Settings_Page.php:572
+#: src/Admin/Settings_Page.php:531
 msgid "Non compris dans la licence actuelle."
 msgstr ""
 
 #. translators: %s: license plan.
-#: src/Admin/Settings_Page.php:583
+#: src/Admin/Settings_Page.php:542
 #, php-format
 msgid "Inclus dans %s"
 msgstr ""
 
-#: src/Admin/Settings_Page.php:599
+#: src/Admin/Settings_Page.php:558
 msgid "Omnibus — prix de référence"
 msgstr ""
 
-#: src/Admin/Settings_Page.php:600
+#: src/Admin/Settings_Page.php:559
 msgid "Prix le plus bas des 30 derniers jours."
 msgstr ""
 
-#: src/Admin/Settings_Page.php:604
+#: src/Admin/Settings_Page.php:563
 msgid "Rétractation, avis clients et prix affichés par défaut."
 msgstr ""
 
-#: src/Admin/Settings_Page.php:607
+#: src/Admin/Settings_Page.php:566
 msgid "AGEC — infos produit"
 msgstr ""
 
-#: src/Admin/Settings_Page.php:608
+#: src/Admin/Settings_Page.php:567
 msgid "Triman, consignes de tri, substances."
 msgstr ""
 
-#: src/Admin/Settings_Page.php:611
+#: src/Admin/Settings_Page.php:570
 #: src/Compliance/Score_Calculator.php:495
 #: src/Compliance/Score_Calculator.php:511
 #: src/Compliance/Score_Calculator.php:527
@@ -1004,15 +949,15 @@ msgstr ""
 msgid "Accessibilité RGAA / EAA"
 msgstr ""
 
-#: src/Admin/Settings_Page.php:612
+#: src/Admin/Settings_Page.php:571
 msgid "Document à publier et scan des pages."
 msgstr ""
 
-#: src/Admin/Settings_Page.php:616
+#: src/Admin/Settings_Page.php:575
 msgid "Mentions légales, CGV, confidentialité, retours."
 msgstr ""
 
-#: src/Admin/Settings_Page.php:619
+#: src/Admin/Settings_Page.php:578
 #: src/Compliance/Score_Calculator.php:707
 #: src/Compliance/Score_Calculator.php:733
 #: src/Compliance/Score_Calculator.php:749
@@ -1021,127 +966,102 @@ msgstr ""
 msgid "Facturation électronique"
 msgstr ""
 
-#: src/Admin/Settings_Page.php:620
+#: src/Admin/Settings_Page.php:579
 msgid "Factures Factur-X et numérotation continue."
 msgstr ""
 
-#: src/Admin/Settings_Page.php:634
+#: src/Admin/Settings_Page.php:593
 msgid "Le prix le plus bas des 30 derniers jours, sur les produits en promotion."
 msgstr ""
 
-#: src/Admin/Settings_Page.php:635
+#: src/Admin/Settings_Page.php:594
 msgid "Prix le plus bas des 30 derniers jours : 44,90 €"
 msgstr ""
 
-#: src/Admin/Settings_Page.php:643
+#: src/Admin/Settings_Page.php:602
 msgid "Le délai et le formulaire type."
 msgstr ""
 
-#: src/Admin/Settings_Page.php:644
+#: src/Admin/Settings_Page.php:603
 msgid "Droit de rétractation : 14 jours · formulaire type"
 msgstr ""
 
-#: src/Admin/Settings_Page.php:651
+#: src/Admin/Settings_Page.php:610
 #: src/Modules/Precontractuel/Renderer.php:95
 msgid "Vérification des avis clients"
 msgstr ""
 
-#: src/Admin/Settings_Page.php:652
+#: src/Admin/Settings_Page.php:611
 msgid "Explique comment les avis sont contrôlés."
 msgstr ""
 
-#: src/Admin/Settings_Page.php:653
+#: src/Admin/Settings_Page.php:612
 msgid "Avis clients : comment ils sont contrôlés"
 msgstr ""
 
-#: src/Admin/Settings_Page.php:660
+#: src/Admin/Settings_Page.php:619
 msgid "Informations AGEC produit"
 msgstr ""
 
-#: src/Admin/Settings_Page.php:661
+#: src/Admin/Settings_Page.php:620
 msgid "Indices, consignes de tri, environnement."
 msgstr ""
 
-#: src/Admin/Settings_Page.php:662
+#: src/Admin/Settings_Page.php:621
 msgid "Recyclable · à déposer dans le bac de tri"
 msgstr ""
 
-#: src/Admin/Settings_Page.php:691
-#: src/Support/WooCommerce.php:53
-msgid "Absent"
-msgstr ""
-
-#: src/Admin/Settings_Page.php:695
-msgid "Présent et non expiré"
-msgstr ""
-
-#: src/Admin/Settings_Page.php:696
-msgid "Présent mais expiré"
-msgstr ""
-
-#: src/Admin/Settings_Page.php:701
-msgid "Clé publique absente"
-msgstr ""
-
-#: src/Admin/Settings_Page.php:705
-msgid "Signature valide"
-msgstr ""
-
-#: src/Admin/Settings_Page.php:706
-msgid "Signature invalide ou jeton expiré"
-msgstr ""
-
-#: src/Admin/Settings_Page.php:720
+#: src/Admin/Settings_Page.php:659
 msgid "Licence activée."
 msgstr ""
 
-#: src/Admin/Settings_Page.php:721
+#: src/Admin/Settings_Page.php:660
 msgid "Activation impossible. Vérifiez la clé ou la disponibilité de l'API."
 msgstr ""
 
-#: src/Admin/Settings_Page.php:722
+#: src/Admin/Settings_Page.php:661
 #: src/Licensing/License_Manager.php:110
 msgid "Veuillez renseigner une clé de licence."
 msgstr ""
 
-#: src/Admin/Settings_Page.php:723
+#: src/Admin/Settings_Page.php:662
 msgid "Vérification de licence terminée."
 msgstr ""
 
-#: src/Admin/Settings_Page.php:724
+#: src/Admin/Settings_Page.php:663
 #: src/Licensing/License_Manager.php:162
 msgid "Licence désactivée localement."
 msgstr ""
 
-#: src/Admin/Settings_Page.php:752
+#: src/Admin/Settings_Page.php:691
 msgid "Mises à jour Pro"
 msgstr ""
 
-#: src/Admin/Settings_Page.php:753
+#: src/Admin/Settings_Page.php:692
 msgid "Modèles de pages légales"
 msgstr ""
 
-#: src/Admin/Settings_Page.php:754
+#: src/Admin/Settings_Page.php:693
 msgid "Scan d'accessibilité"
 msgstr ""
 
-#: src/Admin/Settings_Page.php:755
+#: src/Admin/Settings_Page.php:694
 msgid "Déclaration PDF"
 msgstr ""
 
-#: src/Admin/Settings_Page.php:756
+#: src/Admin/Settings_Page.php:695
 msgid "Multi-sites agence"
 msgstr ""
 
-#: src/Admin/Settings_Page.php:757
+#: src/Admin/Settings_Page.php:696
 msgid "Mentions AGEC"
 msgstr ""
 
-#: src/Admin/Settings_Page.php:758
+#: src/Admin/Settings_Page.php:697
 msgid "Factures électroniques"
 msgstr ""
 
-#: src/Admin/Settings_Page.php:804
+#: src/Admin/Settings_Page.php:743
 #: src/Modules/Precontractuel/Renderer.php:180
 msgid "Les avis clients affichés sur ce site proviennent de clients ayant passé commande. Ils peuvent faire l'objet d'une modération avant publication."
 msgstr ""
@@ -2053,6 +1973,10 @@ msgstr ""
 
 #: src/Support/Product_Page_Positions.php:34
 msgid "Après les onglets produit"
+msgstr ""
+
+#: src/Support/WooCommerce.php:53
+msgid "Absent"
 msgstr ""
 
 #. translators: 1: current WooCommerce version, 2: minimum supported version.

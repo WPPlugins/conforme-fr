@@ -965,6 +965,19 @@
 	max-width: 560px;
 }
 
+.wccfr-ui-license-actions {
+	align-items: flex-start;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+}
+
+/* Ouvert, le formulaire de clé passe sous les boutons, sur toute la largeur. */
+.wccfr-ui-license-actions .wccfr-ui-change-key[open] {
+	flex-basis: 100%;
+	order: 1;
+}
+
 .wccfr-ui-change-key[open] .wccfr-ui-license-form {
 	margin-top: 16px;
 }
