@@ -147,7 +147,7 @@ final class Help_Page {
 			<div class="wccfr-ui-panel__head">
 				<div>
 					<h2 id="wccfr-help-blocks"><?php esc_html_e( 'Blocs Gutenberg', 'conforme-fr' ); ?></h2>
-					<p><?php esc_html_e( 'Dans l\'éditeur, tapez « / » puis « Conformité » pour les retrouver.', 'conforme-fr' ); ?></p>
+					<p><?php esc_html_e( 'Dans l\'éditeur, tapez « / » puis « Conforme FR » pour les retrouver.', 'conforme-fr' ); ?></p>
 				</div>
 			</div>
 			<ul class="wccfr-ui-blocks">

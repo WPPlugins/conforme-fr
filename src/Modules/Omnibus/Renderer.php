@@ -81,7 +81,10 @@ final class Renderer {
 			return '';
 		}
 
-		$current_price    = (float) $current_price;
+		// Shown as the shop shows its prices, with or without tax, so that the
+		// reference compares with the struck-through price next to it.
+		$reference_price  = $this->to_display_price( $product, $reference_price );
+		$current_price    = $this->to_display_price( $product, (float) $current_price );
 		$discount_percent = null;
 
 		if ( $reference_price > 0 && $reference_price > $current_price ) {
@@ -117,6 +120,27 @@ final class Renderer {
 		if ( file_exists( $template ) ) {
 			require $template;
 		}
+	}
+
+	/**
+	 * A price as the shop displays it, with or without tax (WooCommerce
+	 * setting). The history stores prices as they were entered.
+	 *
+	 * @param mixed $product WooCommerce product object.
+	 * @param float $price   Price as entered.
+	 */
+	private function to_display_price( mixed $product, float $price ): float {
+		if ( ! function_exists( 'wc_get_price_to_display' ) ) {
+			return $price;
+		}
+
+		return (float) wc_get_price_to_display(
+			$product,
+			array(
+				'price' => $price,
+				'qty'   => 1,
+			)
+		);
 	}
 
 	/**

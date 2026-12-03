@@ -7,7 +7,7 @@
   "category": "widgets",
   "icon": "media-document",
   "description": "Affiche l'encart de droit de rétractation et le lien vers le formulaire type.",
-  "keywords": ["conformité fr"],
+  "keywords": ["conforme fr", "conformité"],
   "textdomain": "conforme-fr",
   "supports": {
     "html": false

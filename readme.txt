@@ -4,7 +4,7 @@ Tags: woocommerce, france, omnibus, compliance, withdrawal
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 8.1
-Stable tag: 1.0.3
+Stable tag: 1.0.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -70,7 +70,7 @@ No. The companion plugins require this one and add their own features to it.
 
 == External services ==
 
-This plugin connects to the Facilitech licensing service (https://api.facilitech.fr) only after you enter a license key for one of the paid companion plugins, in Conformité FR > Réglages > Licence. Nothing is sent before that.
+This plugin connects to the Facilitech licensing service (https://api.facilitech.fr) only after you enter a license key for one of the paid companion plugins, in Conforme FR > Réglages > Licence. Nothing is sent before that.
 
 * When: when you activate, check or deactivate the key, and once a day while a key is saved, to confirm it is still valid.
 * What is sent: the license key, the site address and its domain, the admin address, the versions of the plugin, WordPress, WooCommerce and PHP, whether the site is a multisite, and whether it looks like a local test site.
@@ -79,6 +79,12 @@ This plugin connects to the Facilitech licensing service (https://api.facilitech
 The service is provided by Facilitech: [terms of sale](https://conforme-wp.fr/cgv), [privacy policy](https://conforme-wp.fr/confidentialite).
 
 == Changelog ==
+
+= 1.0.4 =
+
+* Omnibus: on a shop that shows its prices without tax, the reference price is shown without tax too, like the struck-through price next to it. It was shown as entered, with tax.
+* Omnibus block: its description gives the rule as the plugin applies it, the lowest price of the 30 days before the promotion.
+* Blocks are found in the inserter by typing "Conforme FR" (or "conformité").
 
 = 1.0.3 =
 

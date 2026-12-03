@@ -6,8 +6,8 @@
   "title": "Prix de référence Omnibus",
   "category": "widgets",
   "icon": "chart-line",
-  "description": "Affiche le prix le plus bas constaté sur les 30 derniers jours.",
-  "keywords": ["conformité fr"],
+  "description": "Affiche le prix le plus bas des 30 jours précédant la promotion.",
+  "keywords": ["conforme fr", "conformité"],
   "textdomain": "conforme-fr",
   "supports": {
     "html": false

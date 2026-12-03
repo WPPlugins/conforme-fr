@@ -7,7 +7,7 @@
   "category": "widgets",
   "icon": "star-filled",
   "description": "Affiche la méthode de vérification des avis clients.",
-  "keywords": ["conformité fr"],
+  "keywords": ["conforme fr", "conformité"],
   "textdomain": "conforme-fr",
   "supports": {
     "html": false
