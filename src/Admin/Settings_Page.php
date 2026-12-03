@@ -556,7 +556,7 @@ final class Settings_Page {
 		return array(
 			'omnibus'        => array(
 				'name'        => __( 'Omnibus — prix de référence', 'conforme-fr' ),
-				'description' => __( 'Prix le plus bas des 30 derniers jours.', 'conforme-fr' ),
+				'description' => __( 'Prix le plus bas des 30 jours avant la promotion.', 'conforme-fr' ),
 			),
 			'precontractuel' => array(
 				'name'        => __( 'Infos avant achat', 'conforme-fr' ),
@@ -590,8 +590,8 @@ final class Settings_Page {
 		$mentions = array(
 			'omnibus'      => array(
 				'name'         => __( 'Prix de référence Omnibus', 'conforme-fr' ),
-				'description'  => __( 'Le prix le plus bas des 30 derniers jours, sur les produits en promotion.', 'conforme-fr' ),
-				'sample'       => __( 'Prix le plus bas des 30 derniers jours : 44,90 €', 'conforme-fr' ),
+				'description'  => __( 'Le prix le plus bas des 30 jours avant la promotion, sur les produits en promotion.', 'conforme-fr' ),
+				'sample'       => __( 'Prix le plus bas des 30 jours précédant la promotion : 44,90 €', 'conforme-fr' ),
 				'pro'          => false,
 				'display'      => 'display_omnibus_product',
 				'position_key' => 'omnibus_product_position',

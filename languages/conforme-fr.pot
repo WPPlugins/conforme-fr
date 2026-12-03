@@ -2,14 +2,14 @@
 # This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Conforme FR – French Compliance for WooCommerce 1.0.1\n"
+"Project-Id-Version: Conforme FR – French Compliance for WooCommerce 1.0.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/conforme-fr\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-03T11:40:35+00:00\n"
+"POT-Creation-Date: 2026-12-03T13:26:16+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: conforme-fr\n"
@@ -54,11 +54,11 @@ msgstr ""
 #: src/Admin/Admin_Menu.php:73
 #: src/Admin/Dashboard_Page.php:342
 #: src/Admin/Settings_Page.php:562
-#: src/Compliance/Score_Calculator.php:282
-#: src/Compliance/Score_Calculator.php:297
-#: src/Compliance/Score_Calculator.php:336
-#: src/Compliance/Score_Calculator.php:351
-#: src/Compliance/Score_Calculator.php:369
+#: src/Compliance/Score_Calculator.php:347
+#: src/Compliance/Score_Calculator.php:362
+#: src/Compliance/Score_Calculator.php:401
+#: src/Compliance/Score_Calculator.php:416
+#: src/Compliance/Score_Calculator.php:434
 #: src/Modules/Precontractuel/Module.php:40
 msgid "Infos avant achat"
 msgstr ""
@@ -256,6 +256,7 @@ msgid "Corriger automatiquement"
 msgstr ""
 
 #: src/Admin/Dashboard_Page.php:354
+#: src/Compliance/Score_Calculator.php:211
 msgid "Voir le produit"
 msgstr ""
 
@@ -420,7 +421,7 @@ msgstr ""
 
 #: src/Admin/Dashboard_Page.php:597
 #: src/Admin/Settings_Page.php:574
-#: src/Compliance/Score_Calculator.php:622
+#: src/Compliance/Score_Calculator.php:687
 msgid "Pages légales"
 msgstr ""
 
@@ -923,7 +924,7 @@ msgid "Omnibus — prix de référence"
 msgstr ""
 
 #: src/Admin/Settings_Page.php:559
-msgid "Prix le plus bas des 30 derniers jours."
+msgid "Prix le plus bas des 30 jours avant la promotion."
 msgstr ""
 
 #: src/Admin/Settings_Page.php:563
@@ -939,13 +940,13 @@ msgid "Triman, consignes de tri, substances."
 msgstr ""
 
 #: src/Admin/Settings_Page.php:570
-#: src/Compliance/Score_Calculator.php:495
-#: src/Compliance/Score_Calculator.php:511
-#: src/Compliance/Score_Calculator.php:527
-#: src/Compliance/Score_Calculator.php:552
-#: src/Compliance/Score_Calculator.php:568
-#: src/Compliance/Score_Calculator.php:587
-#: src/Compliance/Score_Calculator.php:607
+#: src/Compliance/Score_Calculator.php:560
+#: src/Compliance/Score_Calculator.php:576
+#: src/Compliance/Score_Calculator.php:592
+#: src/Compliance/Score_Calculator.php:617
+#: src/Compliance/Score_Calculator.php:633
+#: src/Compliance/Score_Calculator.php:652
+#: src/Compliance/Score_Calculator.php:672
 msgid "Accessibilité RGAA / EAA"
 msgstr ""
 
@@ -958,10 +959,10 @@ msgid "Mentions légales, CGV, confidentialité, retours."
 msgstr ""
 
 #: src/Admin/Settings_Page.php:578
-#: src/Compliance/Score_Calculator.php:707
-#: src/Compliance/Score_Calculator.php:733
-#: src/Compliance/Score_Calculator.php:749
-#: src/Compliance/Score_Calculator.php:766
+#: src/Compliance/Score_Calculator.php:772
+#: src/Compliance/Score_Calculator.php:798
+#: src/Compliance/Score_Calculator.php:814
+#: src/Compliance/Score_Calculator.php:831
 #: src/Support/Formatting.php:81
 msgid "Facturation électronique"
 msgstr ""
@@ -971,11 +972,11 @@ msgid "Factures Factur-X et numérotation continue."
 msgstr ""
 
 #: src/Admin/Settings_Page.php:593
-msgid "Le prix le plus bas des 30 derniers jours, sur les produits en promotion."
+msgid "Le prix le plus bas des 30 jours avant la promotion, sur les produits en promotion."
 msgstr ""
 
 #: src/Admin/Settings_Page.php:594
-msgid "Prix le plus bas des 30 derniers jours : 44,90 €"
+msgid "Prix le plus bas des 30 jours précédant la promotion : 44,90 €"
 msgstr ""
 
 #: src/Admin/Settings_Page.php:602
@@ -1138,367 +1139,386 @@ msgstr ""
 msgid "CGV : dernière modification le %s."
 msgstr ""
 
-#: src/Compliance/Score_Calculator.php:129
-#: src/Compliance/Score_Calculator.php:143
-#: src/Compliance/Score_Calculator.php:156
+#: src/Compliance/Score_Calculator.php:130
+#: src/Compliance/Score_Calculator.php:144
+#: src/Compliance/Score_Calculator.php:157
 msgid "Environnement WooCommerce"
 msgstr ""
 
-#: src/Compliance/Score_Calculator.php:131
+#: src/Compliance/Score_Calculator.php:132
 msgid "WooCommerce est absent."
 msgstr ""
 
-#: src/Compliance/Score_Calculator.php:132
+#: src/Compliance/Score_Calculator.php:133
 msgid "Les modules e-commerce restent inactifs tant que WooCommerce n'est pas actif."
 msgstr ""
 
-#: src/Compliance/Score_Calculator.php:133
+#: src/Compliance/Score_Calculator.php:134
 msgid "Installer WooCommerce"
 msgstr ""
 
-#: src/Compliance/Score_Calculator.php:146
+#: src/Compliance/Score_Calculator.php:147
 msgid "La cible conseillée est WooCommerce 8.3 ou plus récente pour HPOS et les blocs modernes."
 msgstr ""
 
-#: src/Compliance/Score_Calculator.php:147
+#: src/Compliance/Score_Calculator.php:148
 msgid "Voir les extensions"
 msgstr ""
 
-#: src/Compliance/Score_Calculator.php:159
+#: src/Compliance/Score_Calculator.php:160
 msgid "La base technique est compatible avec les modules e-commerce."
 msgstr ""
 
-#: src/Compliance/Score_Calculator.php:170
-#: src/Compliance/Score_Calculator.php:185
-#: src/Compliance/Score_Calculator.php:202
-#: src/Compliance/Score_Calculator.php:216
+#: src/Compliance/Score_Calculator.php:171
+#: src/Compliance/Score_Calculator.php:186
+#: src/Compliance/Score_Calculator.php:203
+#: src/Compliance/Score_Calculator.php:224
+#: src/Compliance/Score_Calculator.php:238
 #: src/Modules/Omnibus/Module.php:55
 msgid "Omnibus - prix de référence 30 jours"
 msgstr ""
 
-#: src/Compliance/Score_Calculator.php:172
+#: src/Compliance/Score_Calculator.php:173
 msgid "Le module Omnibus est désactivé."
 msgstr ""
 
-#: src/Compliance/Score_Calculator.php:173
+#: src/Compliance/Score_Calculator.php:174
 msgid "Activez le module pour enregistrer l'historique des prix et afficher la mention réglementaire."
 msgstr ""
 
-#: src/Compliance/Score_Calculator.php:174
-#: src/Compliance/Score_Calculator.php:286
-#: src/Compliance/Score_Calculator.php:405
-#: src/Compliance/Score_Calculator.php:515
-#: src/Compliance/Score_Calculator.php:624
+#: src/Compliance/Score_Calculator.php:175
+#: src/Compliance/Score_Calculator.php:351
+#: src/Compliance/Score_Calculator.php:470
+#: src/Compliance/Score_Calculator.php:580
+#: src/Compliance/Score_Calculator.php:689
 msgid "Ouvrir les réglages"
 msgstr ""
 
-#: src/Compliance/Score_Calculator.php:187
+#: src/Compliance/Score_Calculator.php:188
 msgid "Le module Omnibus ne peut pas démarrer."
 msgstr ""
 
-#: src/Compliance/Score_Calculator.php:188
-#: src/Compliance/Score_Calculator.php:300
+#: src/Compliance/Score_Calculator.php:189
+#: src/Compliance/Score_Calculator.php:365
 msgid "Vérifiez que WooCommerce est actif et suffisamment récent."
 msgstr ""
 
-#: src/Compliance/Score_Calculator.php:189
-#: src/Compliance/Score_Calculator.php:301
-#: src/Compliance/Score_Calculator.php:421
-#: src/Compliance/Score_Calculator.php:531
+#: src/Compliance/Score_Calculator.php:190
+#: src/Compliance/Score_Calculator.php:366
+#: src/Compliance/Score_Calculator.php:486
+#: src/Compliance/Score_Calculator.php:596
 msgid "Voir les réglages"
 msgstr ""
 
-#: src/Compliance/Score_Calculator.php:204
+#. translators: %s: number of products.
+#: src/Compliance/Score_Calculator.php:207
+#, php-format
+msgid "%s promotion sans prix de référence connu."
+msgid_plural "%s promotions sans prix de référence connu."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Compliance/Score_Calculator.php:226
 msgid "Le module est actif, mais aucun prix n'a encore été capturé."
 msgstr ""
 
-#: src/Compliance/Score_Calculator.php:205
+#: src/Compliance/Score_Calculator.php:227
 msgid "Sauvegardez un produit ou laissez tourner le snapshot initial Action Scheduler."
 msgstr ""
 
-#: src/Compliance/Score_Calculator.php:206
-#: src/Compliance/Score_Calculator.php:224
+#: src/Compliance/Score_Calculator.php:228
+#: src/Compliance/Score_Calculator.php:246
 msgid "Voir les produits"
 msgstr ""
 
 #. translators: %d: snapshot count.
-#: src/Compliance/Score_Calculator.php:220
+#: src/Compliance/Score_Calculator.php:242
 #, php-format
 msgid "%d capture de prix enregistrée."
 msgid_plural "%d captures de prix enregistrées."
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/Compliance/Score_Calculator.php:232
+#: src/Compliance/Score_Calculator.php:254
 msgid "Affichage automatique désactivé : la mention n'apparaît que là où vous insérez le shortcode ou le bloc."
 msgstr ""
 
-#: src/Compliance/Score_Calculator.php:238
+#: src/Compliance/Score_Calculator.php:260
 msgid "Aucun produit en promotion. La mention s'affichera automatiquement sur les prochains."
 msgstr ""
 
 #. translators: %s: number of products on sale.
-#: src/Compliance/Score_Calculator.php:243
+#: src/Compliance/Score_Calculator.php:265
 #, php-format
-msgid "Le prix le plus bas des 30 derniers jours s'affiche automatiquement sur %s produit en promotion."
-msgid_plural "Le prix le plus bas des 30 derniers jours s'affiche automatiquement sur vos %s produits en promotion."
+msgid "Le prix de référence s'affiche automatiquement sur %s produit en promotion."
+msgid_plural "Le prix de référence s'affiche automatiquement sur vos %s produits en promotion."
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/Compliance/Score_Calculator.php:284
+#: src/Compliance/Score_Calculator.php:308
+msgid "La mention n'apparaît pas sur ces produits : leur promotion a commencé avant que le plugin enregistre leur prix, le prix de référence est donc inconnu. Une réduction annoncée sans prix de référence peut être sanctionnée : terminez ces promotions, ou vérifiez leur prix de référence vous-même."
+msgstr ""
+
+#. translators: %s: product names.
+#: src/Compliance/Score_Calculator.php:309
+#, php-format
+msgid "Par exemple : %s."
+msgstr ""
+
+#: src/Compliance/Score_Calculator.php:349
 msgid "Le module Infos avant achat est désactivé."
 msgstr ""
 
-#: src/Compliance/Score_Calculator.php:285
+#: src/Compliance/Score_Calculator.php:350
 msgid "Ce module couvre la rétractation, le formulaire type, les avis clients et les options payantes présélectionnées."
 msgstr ""
 
-#: src/Compliance/Score_Calculator.php:299
+#: src/Compliance/Score_Calculator.php:364
 msgid "Le module Infos avant achat ne peut pas démarrer."
 msgstr ""
 
-#: src/Compliance/Score_Calculator.php:338
+#: src/Compliance/Score_Calculator.php:403
 msgid "Encart rétractation disponible, scan options payantes non lancé."
 msgstr ""
 
-#: src/Compliance/Score_Calculator.php:339
+#: src/Compliance/Score_Calculator.php:404
 msgid "Lancez le diagnostic pour vérifier les variations par défaut potentiellement payantes."
 msgstr ""
 
-#: src/Compliance/Score_Calculator.php:340
+#: src/Compliance/Score_Calculator.php:405
 #: src/Modules/Precontractuel/Paid_Options_Admin.php:358
 msgid "Lancer le diagnostic"
 msgstr ""
 
 #. translators: %d: finding count.
-#: src/Compliance/Score_Calculator.php:355
+#: src/Compliance/Score_Calculator.php:420
 #, php-format
 msgid "%d produit suspect détecté."
 msgid_plural "%d produits suspects détectés."
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/Compliance/Score_Calculator.php:358
+#: src/Compliance/Score_Calculator.php:423
 msgid "Vérifiez les variations par défaut plus chères que l'option la moins chère."
 msgstr ""
 
-#: src/Compliance/Score_Calculator.php:359
-#: src/Compliance/Score_Calculator.php:373
+#: src/Compliance/Score_Calculator.php:424
+#: src/Compliance/Score_Calculator.php:438
 msgid "Voir le diagnostic"
 msgstr ""
 
-#: src/Compliance/Score_Calculator.php:371
+#: src/Compliance/Score_Calculator.php:436
 msgid "Encart rétractation, avis clients et diagnostic options OK."
 msgstr ""
 
-#: src/Compliance/Score_Calculator.php:372
+#: src/Compliance/Score_Calculator.php:437
 msgid "Checkout classique, checkout blocs, formulaire type et mention avis sont disponibles. Aucun produit suspect dans le dernier scan."
 msgstr ""
 
-#: src/Compliance/Score_Calculator.php:385
-#: src/Compliance/Score_Calculator.php:401
-#: src/Compliance/Score_Calculator.php:417
-#: src/Compliance/Score_Calculator.php:435
 #: src/Compliance/Score_Calculator.php:450
+#: src/Compliance/Score_Calculator.php:466
+#: src/Compliance/Score_Calculator.php:482
+#: src/Compliance/Score_Calculator.php:500
+#: src/Compliance/Score_Calculator.php:515
 msgid "AGEC - informations produit"
 msgstr ""
 
-#: src/Compliance/Score_Calculator.php:387
-#: src/Compliance/Score_Calculator.php:497
-#: src/Compliance/Score_Calculator.php:635
+#: src/Compliance/Score_Calculator.php:452
+#: src/Compliance/Score_Calculator.php:562
+#: src/Compliance/Score_Calculator.php:700
 msgid "Fonctionnalité Pro verrouillée."
 msgstr ""
 
-#: src/Compliance/Score_Calculator.php:388
+#: src/Compliance/Score_Calculator.php:453
 msgid "Champs Triman, consignes de tri, indices et substances dangereuses."
 msgstr ""
 
-#: src/Compliance/Score_Calculator.php:389
-#: src/Compliance/Score_Calculator.php:499
-#: src/Compliance/Score_Calculator.php:636
-#: src/Compliance/Score_Calculator.php:711
+#: src/Compliance/Score_Calculator.php:454
+#: src/Compliance/Score_Calculator.php:564
+#: src/Compliance/Score_Calculator.php:701
+#: src/Compliance/Score_Calculator.php:776
 msgid "Configurer la licence"
 msgstr ""
 
-#: src/Compliance/Score_Calculator.php:403
+#: src/Compliance/Score_Calculator.php:468
 msgid "Le module AGEC est désactivé."
 msgstr ""
 
-#: src/Compliance/Score_Calculator.php:404
+#: src/Compliance/Score_Calculator.php:469
 msgid "Activez le module pour saisir et afficher les informations environnementales des produits concernés."
 msgstr ""
 
-#: src/Compliance/Score_Calculator.php:419
+#: src/Compliance/Score_Calculator.php:484
 msgid "Le module AGEC ne peut pas démarrer."
 msgstr ""
 
-#: src/Compliance/Score_Calculator.php:420
+#: src/Compliance/Score_Calculator.php:485
 msgid "Vérifiez que WooCommerce est actif, compatible et que la licence Pro est valide."
 msgstr ""
 
-#: src/Compliance/Score_Calculator.php:437
+#: src/Compliance/Score_Calculator.php:502
 msgid "Module actif, aucun produit renseigné."
 msgstr ""
 
-#: src/Compliance/Score_Calculator.php:438
+#: src/Compliance/Score_Calculator.php:503
 msgid "Ouvrez un produit puis complétez l'onglet Données produit > Conformité FR."
 msgstr ""
 
-#: src/Compliance/Score_Calculator.php:439
-#: src/Compliance/Score_Calculator.php:454
+#: src/Compliance/Score_Calculator.php:504
+#: src/Compliance/Score_Calculator.php:519
 msgid "Importer AGEC"
 msgstr ""
 
-#: src/Compliance/Score_Calculator.php:452
+#: src/Compliance/Score_Calculator.php:517
 msgid "Au moins un produit contient des données AGEC."
 msgstr ""
 
-#: src/Compliance/Score_Calculator.php:453
+#: src/Compliance/Score_Calculator.php:518
 msgid "Le bloc peut s'afficher automatiquement sur fiche produit, via shortcode ou via bloc Gutenberg."
 msgstr ""
 
-#: src/Compliance/Score_Calculator.php:498
+#: src/Compliance/Score_Calculator.php:563
 msgid "Déclaration d'accessibilité, mention de conformité et futur scan assisté."
 msgstr ""
 
-#: src/Compliance/Score_Calculator.php:513
+#: src/Compliance/Score_Calculator.php:578
 msgid "Le module Accessibilité est désactivé."
 msgstr ""
 
-#: src/Compliance/Score_Calculator.php:514
+#: src/Compliance/Score_Calculator.php:579
 msgid "Activez le module pour préparer la déclaration d'accessibilité."
 msgstr ""
 
-#: src/Compliance/Score_Calculator.php:529
+#: src/Compliance/Score_Calculator.php:594
 msgid "Le module Accessibilité ne peut pas démarrer."
 msgstr ""
 
-#: src/Compliance/Score_Calculator.php:530
+#: src/Compliance/Score_Calculator.php:595
 msgid "Vérifiez que la licence Pro est valide."
 msgstr ""
 
-#: src/Compliance/Score_Calculator.php:554
+#: src/Compliance/Score_Calculator.php:619
 msgid "Déclaration à configurer."
 msgstr ""
 
-#: src/Compliance/Score_Calculator.php:555
+#: src/Compliance/Score_Calculator.php:620
 msgid "Renseignez les informations d'audit puis générez la page de déclaration."
 msgstr ""
 
-#: src/Compliance/Score_Calculator.php:556
-#: src/Compliance/Score_Calculator.php:753
+#: src/Compliance/Score_Calculator.php:621
+#: src/Compliance/Score_Calculator.php:818
 msgid "Configurer"
 msgstr ""
 
-#: src/Compliance/Score_Calculator.php:570
+#: src/Compliance/Score_Calculator.php:635
 msgid "Déclaration générée, scan à lancer."
 msgstr ""
 
-#: src/Compliance/Score_Calculator.php:571
+#: src/Compliance/Score_Calculator.php:636
 msgid "Lancez le scan automatique pour obtenir une première liste de corrections prioritaires."
 msgstr ""
 
-#: src/Compliance/Score_Calculator.php:572
+#: src/Compliance/Score_Calculator.php:637
 msgid "Lancer le scan"
 msgstr ""
 
 #. translators: 1: issue count, 2: critical issue count.
-#: src/Compliance/Score_Calculator.php:591
+#: src/Compliance/Score_Calculator.php:656
 #, php-format
 msgid "Scan terminé : %1$d points détectés, dont %2$d critiques."
 msgstr ""
 
-#: src/Compliance/Score_Calculator.php:595
+#: src/Compliance/Score_Calculator.php:660
 msgid "Consultez les résultats du scan automatique et corrigez les points prioritaires. Un audit RGAA complet reste nécessaire pour valider la conformité."
 msgstr ""
 
-#: src/Compliance/Score_Calculator.php:596
+#: src/Compliance/Score_Calculator.php:661
 msgid "Voir les résultats"
 msgstr ""
 
-#: src/Compliance/Score_Calculator.php:609
+#: src/Compliance/Score_Calculator.php:674
 msgid "Déclaration générée et scan automatique sans signal prioritaire."
 msgstr ""
 
-#: src/Compliance/Score_Calculator.php:610
+#: src/Compliance/Score_Calculator.php:675
 msgid "Le scan automatique ne détecte pas de point prioritaire. Un audit RGAA complet reste nécessaire pour valider la conformité."
 msgstr ""
 
-#: src/Compliance/Score_Calculator.php:611
+#: src/Compliance/Score_Calculator.php:676
 msgid "Voir la déclaration"
 msgstr ""
 
-#: src/Compliance/Score_Calculator.php:623
+#: src/Compliance/Score_Calculator.php:688
 msgid "Modèles de mentions légales, CGV, confidentialité et retours, à relire avant publication."
 msgstr ""
 
-#: src/Compliance/Score_Calculator.php:649
+#: src/Compliance/Score_Calculator.php:714
 msgid "Le module Pages légales ne peut pas démarrer."
 msgstr ""
 
-#: src/Compliance/Score_Calculator.php:650
+#: src/Compliance/Score_Calculator.php:715
 msgid "Le module Pages légales est désactivé."
 msgstr ""
 
-#: src/Compliance/Score_Calculator.php:662
+#: src/Compliance/Score_Calculator.php:727
 msgid "Voir les pages"
 msgstr ""
 
 #. translators: 1: published pages, 2: total.
-#: src/Compliance/Score_Calculator.php:674
+#: src/Compliance/Score_Calculator.php:739
 #, php-format
 msgid "Pages légales en ligne : %1$d sur %2$d."
 msgstr ""
 
-#: src/Compliance/Score_Calculator.php:685
+#: src/Compliance/Score_Calculator.php:750
 msgid "Vos pages légales sont en ligne."
 msgstr ""
 
-#: src/Compliance/Score_Calculator.php:686
+#: src/Compliance/Score_Calculator.php:751
 msgid "Vos pages légales sont en ligne. Relisez-les quand votre activité ou un modèle change."
 msgstr ""
 
-#: src/Compliance/Score_Calculator.php:709
+#: src/Compliance/Score_Calculator.php:774
 msgid "Fonctionnalité du plan Facturation, verrouillée."
 msgstr ""
 
-#: src/Compliance/Score_Calculator.php:710
+#: src/Compliance/Score_Calculator.php:775
 msgid "Génération, validation et numérotation légale des factures Factur-X."
 msgstr ""
 
-#: src/Compliance/Score_Calculator.php:735
+#: src/Compliance/Score_Calculator.php:800
 msgid "Le plugin compagnon Facturation électronique n'est pas installé."
 msgstr ""
 
-#: src/Compliance/Score_Calculator.php:736
+#: src/Compliance/Score_Calculator.php:801
 msgid "Téléchargez-le depuis votre espace client puis activez-le en plus de ce plugin."
 msgstr ""
 
-#: src/Compliance/Score_Calculator.php:737
+#: src/Compliance/Score_Calculator.php:802
 msgid "Ouvrir mon compte"
 msgstr ""
 
-#: src/Compliance/Score_Calculator.php:751
+#: src/Compliance/Score_Calculator.php:816
 msgid "Numérotation légale à configurer."
 msgstr ""
 
-#: src/Compliance/Score_Calculator.php:752
+#: src/Compliance/Score_Calculator.php:817
 msgid "Réglez le préfixe et le compteur de départ avant la première émission de l'année."
 msgstr ""
 
 #. translators: %d: number of issued documents.
-#: src/Compliance/Score_Calculator.php:770
+#: src/Compliance/Score_Calculator.php:835
 #, php-format
 msgid "Numérotation configurée, %d document émis."
 msgid_plural "Numérotation configurée, %d documents émis."
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/Compliance/Score_Calculator.php:773
+#: src/Compliance/Score_Calculator.php:838
 msgid "Chaque facture et avoir Factur-X reste validé et numéroté avant émission."
 msgstr ""
 
-#: src/Compliance/Score_Calculator.php:774
+#: src/Compliance/Score_Calculator.php:839
 msgid "Voir les documents"
 msgstr ""
 
@@ -1992,11 +2012,11 @@ msgid "Actif, version %s"
 msgstr ""
 
 #: templates/omnibus/reference-price.php:23
-msgid "Prix le plus bas constaté sur les 30 derniers jours, selon variation :"
+msgid "Prix le plus bas des 30 jours précédant la promotion, selon variation :"
 msgstr ""
 
 #: templates/omnibus/reference-price.php:24
-msgid "Prix le plus bas constaté sur les 30 derniers jours :"
+msgid "Prix le plus bas des 30 jours précédant la promotion :"
 msgstr ""
 
 #. translators: %d: discount percentage.

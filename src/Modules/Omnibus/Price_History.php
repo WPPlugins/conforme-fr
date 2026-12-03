@@ -16,11 +16,23 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 final class Price_History {
+	/**
+	 * Products on sale whose reference price is unknown, for the dashboard.
+	 */
+	public const MISSING_OPTION = 'wccfr_omnibus_missing_reference';
+
 	private Price_History_Table $table;
 
 	private Cache $cache;
 
 	private Multilingual $multilingual;
+
+	/**
+	 * Reference prices already computed during this request.
+	 *
+	 * @var array<int, float|null>
+	 */
+	private array $references = array();
 
 	public function __construct( Price_History_Table $table, Cache $cache, Multilingual $multilingual ) {
 		$this->table        = $table;
@@ -61,7 +73,8 @@ final class Price_History {
 	}
 
 	/**
-	 * Captures all products for the daily snapshot.
+	 * Daily check: records the prices that changed without a product save
+	 * (imports, direct edits), then lists the promotions with no reference.
 	 */
 	public function capture_all_products(): void {
 		if ( ! function_exists( 'wc_get_products' ) ) {
@@ -83,14 +96,52 @@ final class Price_History {
 			);
 
 			foreach ( $product_ids as $product_id ) {
-				$this->capture_product_id( (int) $product_id, 'daily_snapshot', true );
+				$this->capture_product_id( (int) $product_id, 'daily_check', false );
 			}
 
 			++$page;
 		} while ( count( $product_ids ) === $per_page );
 
-		$this->table->purge_older_than( 45 );
+		$this->table->purge();
 		update_option( 'wccfr_omnibus_last_snapshot_at', time(), false );
+		$this->refresh_missing_references();
+	}
+
+	/**
+	 * Products on sale whose reference price cannot be found: the promotion
+	 * started before the plugin recorded their price. The notice cannot show
+	 * on them; the dashboard lists them.
+	 */
+	public function refresh_missing_references(): void {
+		if ( ! function_exists( 'wc_get_product_ids_on_sale' ) ) {
+			return;
+		}
+
+		$missing = array();
+		$ids     = array_unique( array_filter( array_map( 'absint', wc_get_product_ids_on_sale() ) ) );
+
+		foreach ( array_slice( $ids, 0, 1000 ) as $product_id ) {
+			$product = wc_get_product( $product_id );
+
+			// A variation counts through its parent product.
+			if ( ! $this->is_product( $product ) || $product->is_type( 'variation' ) || 'publish' !== $product->get_status() || ! $product->is_on_sale() ) {
+				continue;
+			}
+
+			if ( null === $this->get_reference_price( $product ) ) {
+				$missing[] = (int) $product->get_id();
+			}
+		}
+
+		update_option(
+			self::MISSING_OPTION,
+			array(
+				'count' => count( $missing ),
+				'ids'   => array_slice( $missing, 0, 20 ),
+				'at'    => time(),
+			),
+			false
+		);
 	}
 
 	/**
@@ -120,17 +171,37 @@ final class Price_History {
 			return null;
 		}
 
-		$current_price = $product->get_price( 'edit' );
-
-		if ( '' === $current_price ) {
+		if ( '' === $product->get_price( 'edit' ) ) {
 			return null;
 		}
 
-		return $this->table->get_lowest_price_excluding_current(
-			$this->get_history_product_ids( $product ),
-			$current_price,
-			30
-		);
+		$product_id = (int) $product->get_id();
+
+		if ( ! array_key_exists( $product_id, $this->references ) ) {
+			$this->references[ $product_id ] = Reference_Price::calculate(
+				$this->table->get_rows( $this->get_history_product_ids( $product ) ),
+				time(),
+				$this->get_sale_start( $product )
+			);
+		}
+
+		return $this->references[ $product_id ];
+	}
+
+	/**
+	 * Start of a scheduled sale, while WooCommerce still holds it (it clears
+	 * the date once the sale has started).
+	 *
+	 * @param mixed $product WooCommerce product object.
+	 */
+	private function get_sale_start( mixed $product ): ?int {
+		if ( ! method_exists( $product, 'get_date_on_sale_from' ) ) {
+			return null;
+		}
+
+		$date = $product->get_date_on_sale_from( 'edit' );
+
+		return is_object( $date ) && method_exists( $date, 'getTimestamp' ) ? (int) $date->getTimestamp() : null;
 	}
 
 	/**
@@ -175,6 +246,7 @@ final class Price_History {
 		}
 
 		if ( $this->table->insert( $snapshot ) ) {
+			unset( $this->references[ (int) $product->get_id() ] );
 			$this->cache->clean_product( (int) $product->get_id() );
 		}
 	}

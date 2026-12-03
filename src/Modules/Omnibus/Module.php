@@ -65,7 +65,6 @@ final class Module implements Module_Interface {
 		add_action( 'woocommerce_update_product', array( $this->price_history, 'capture_product_after_save' ), 10, 1 );
 		add_action( 'woocommerce_new_product_variation', array( $this->price_history, 'capture_product_after_save' ), 10, 1 );
 		add_action( 'woocommerce_update_product_variation', array( $this->price_history, 'capture_product_after_save' ), 10, 1 );
-		add_action( 'woocommerce_scheduled_sales', array( $this->price_history, 'capture_all_products' ), 20 );
 		add_action( self::DAILY_SNAPSHOT_HOOK, array( $this->price_history, 'capture_all_products' ) );
 		add_action( 'wccfr_deactivate', array( $this, 'unschedule' ) );
 

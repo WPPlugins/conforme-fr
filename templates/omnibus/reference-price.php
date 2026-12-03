@@ -20,8 +20,8 @@ if ( ! defined( 'ABSPATH' ) ) {
 		<?php
 		echo esc_html(
 			$is_variable
-				? __( 'Prix le plus bas constaté sur les 30 derniers jours, selon variation :', 'conforme-fr' )
-				: __( 'Prix le plus bas constaté sur les 30 derniers jours :', 'conforme-fr' )
+				? __( 'Prix le plus bas des 30 jours précédant la promotion, selon variation :', 'conforme-fr' )
+				: __( 'Prix le plus bas des 30 jours précédant la promotion :', 'conforme-fr' )
 		);
 		?>
 	</span>

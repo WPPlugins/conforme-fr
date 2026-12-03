@@ -100,97 +100,65 @@ final class Price_History_Table {
 	}
 
 	/**
-	 * Returns the lowest observed price for a list of products.
+	 * History rows of some products, oldest first. A row is written when a
+	 * price changes, so a product holds a handful of them.
 	 *
 	 * @param int[] $product_ids Product IDs.
-	 */
-	public function get_lowest_price( array $product_ids, int $days = 30 ): ?float {
-		global $wpdb;
-
-		$product_ids = array_values( array_filter( array_map( 'absint', $product_ids ) ) );
-
-		if ( array() === $product_ids ) {
-			return null;
-		}
-
-		$placeholders = implode( ', ', array_fill( 0, count( $product_ids ), '%d' ) );
-		$since        = gmdate( 'Y-m-d H:i:s', time() - ( DAY_IN_SECONDS * $days ) );
-		$table_name   = self::get_table_name();
-		$query_args   = array_merge( array( $table_name ), $product_ids, array( $since ) );
-
-		$value = $wpdb->get_var(
-			// phpcs:ignore WordPress.DB.PreparedSQLPlaceholders.ReplacementsWrongNumber -- The table, one ID per %d, then the other values, in one array.
-			$wpdb->prepare(
-				// One %d per product: $placeholders holds only those markers.
-				"SELECT MIN(price) FROM %i WHERE product_id IN ({$placeholders}) AND recorded_at >= %s", // phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared
-				$query_args
-			)
-		);
-
-		if ( null === $value ) {
-			return null;
-		}
-
-		return (float) $value;
-	}
-
-	/**
-	 * Returns the lowest observed price excluding the current active price.
+	 * @param int   $limit       Most recent rows kept, at most.
 	 *
-	 * @param int[] $product_ids   Product IDs.
-	 * @param mixed $current_price Current active product price.
+	 * @return array<int, array<string, mixed>>
 	 */
-	public function get_lowest_price_excluding_current( array $product_ids, mixed $current_price, int $days = 30 ): ?float {
+	public function get_rows( array $product_ids, int $limit = 5000 ): array {
 		global $wpdb;
 
-		$product_ids = array_values( array_filter( array_map( 'absint', $product_ids ) ) );
+		$product_ids = array_values( array_unique( array_filter( array_map( 'absint', $product_ids ) ) ) );
 
 		if ( array() === $product_ids ) {
-			return null;
+			return array();
 		}
 
 		$placeholders = implode( ', ', array_fill( 0, count( $product_ids ), '%d' ) );
-		$since        = gmdate( 'Y-m-d H:i:s', time() - ( DAY_IN_SECONDS * $days ) );
-		$table_name   = self::get_table_name();
-		$query_args   = array_merge(
-			array( $table_name ),
-			$product_ids,
-			array(
-				$since,
-				$this->format_decimal( $current_price ),
-			)
-		);
+		$query_args   = array_merge( array( self::get_table_name() ), $product_ids, array( $limit ) );
 
-		$value = $wpdb->get_var(
-			// phpcs:ignore WordPress.DB.PreparedSQLPlaceholders.ReplacementsWrongNumber -- The table, one ID per %d, then the other values, in one array.
+		$rows = $wpdb->get_results(
+			// phpcs:ignore WordPress.DB.PreparedSQLPlaceholders.ReplacementsWrongNumber -- The table, one ID per %d, then the limit, in one array.
 			$wpdb->prepare(
 				// One %d per product: $placeholders holds only those markers.
-				"SELECT MIN(price) FROM %i WHERE product_id IN ({$placeholders}) AND recorded_at >= %s AND ABS(price - %f) > 0.000001", // phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared
+				"SELECT id, product_id, price, regular_price, recorded_at FROM %i WHERE product_id IN ({$placeholders}) ORDER BY recorded_at DESC, id DESC LIMIT %d", // phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared
 				$query_args
-			)
+			),
+			ARRAY_A
 		);
 
-		if ( null === $value ) {
-			return null;
-		}
-
-		return (float) $value;
+		return is_array( $rows ) ? array_reverse( $rows ) : array();
 	}
 
 	/**
-	 * Deletes old snapshots.
+	 * Deletes what no reference price can need any more: rows older than
+	 * $keep_days, and the daily copies that versions up to 1.0.1 wrote even
+	 * when nothing changed, after 45 days. The latest row of each product
+	 * always stays: it holds the price still applied.
+	 *
+	 * @param int $keep_days Days of history kept.
 	 */
-	public function purge_older_than( int $days = 45 ): int {
+	public function purge( int $keep_days = 400 ): int {
 		global $wpdb;
 
 		$table_name = self::get_table_name();
-		$before     = gmdate( 'Y-m-d H:i:s', time() - ( DAY_IN_SECONDS * $days ) );
 
+		// The derived table is grouped, so MySQL builds it before deleting. Not
+		// "history" as an alias: MariaDB reads DELETE HISTORY as its own command.
 		$deleted = $wpdb->query(
 			$wpdb->prepare(
-				'DELETE FROM %i WHERE recorded_at < %s',
+				'DELETE stale FROM %i AS stale
+				INNER JOIN ( SELECT product_id, MAX(id) AS latest_id FROM %i GROUP BY product_id ) AS latest ON latest.product_id = stale.product_id
+				WHERE stale.id <> latest.latest_id
+				AND ( stale.recorded_at < %s OR ( stale.source = %s AND stale.recorded_at < %s ) )',
 				$table_name,
-				$before
+				$table_name,
+				gmdate( 'Y-m-d H:i:s', time() - ( DAY_IN_SECONDS * $keep_days ) ),
+				'daily_snapshot',
+				gmdate( 'Y-m-d H:i:s', time() - ( DAY_IN_SECONDS * 45 ) )
 			)
 		);
 

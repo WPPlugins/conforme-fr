@@ -21,6 +21,12 @@ delete_option( 'wccfr_license_state' );
 delete_option( 'wccfr_enabled_modules' );
 delete_option( 'wccfr_accessibility_statement' );
 delete_option( 'wccfr_accessibility_scan' );
+delete_option( 'wccfr_legal_pages_page_ids' );
+delete_option( 'wccfr_omnibus_initial_snapshot_enqueued' );
+delete_option( 'wccfr_omnibus_last_snapshot_at' );
+delete_option( 'wccfr_omnibus_missing_reference' );
+delete_option( 'wccfr_precontractuel_paid_options_scan' );
+delete_option( 'wccfr_precontractuel_paid_options_dismissed' );
 delete_metadata( 'user', 0, 'wccfr_dashboard_intro_dismissed', '', true );
 
 if ( is_multisite() ) {

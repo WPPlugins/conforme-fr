@@ -3,7 +3,7 @@
  * Plugin Name: Conforme FR – French Compliance for WooCommerce
  * Plugin URI: https://conforme-wp.fr/
  * Description: Aide les boutiques WooCommerce françaises à afficher le prix de référence Omnibus et les informations avant achat (droit de rétractation).
- * Version: 1.0.1
+ * Version: 1.0.2
  * Requires at least: 6.5
  * Requires PHP: 8.1
  * Requires Plugins: woocommerce
@@ -21,7 +21,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'WCCFR_VERSION', '1.0.1' );
+define( 'WCCFR_VERSION', '1.0.2' );
 define( 'WCCFR_FILE', __FILE__ );
 define( 'WCCFR_PATH', plugin_dir_path( __FILE__ ) );
 define( 'WCCFR_URL', plugin_dir_url( __FILE__ ) );
@@ -86,6 +86,8 @@ add_action(
 	static function () {
 		if ( class_exists( \Automattic\WooCommerce\Utilities\FeaturesUtil::class ) ) {
 			\Automattic\WooCommerce\Utilities\FeaturesUtil::declare_compatibility( 'custom_order_tables', WCCFR_FILE, true );
+			// The withdrawal notice has its own Checkout block integration.
+			\Automattic\WooCommerce\Utilities\FeaturesUtil::declare_compatibility( 'cart_checkout_blocks', WCCFR_FILE, true );
 		}
 	}
 );

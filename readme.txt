@@ -4,7 +4,7 @@ Tags: woocommerce, france, omnibus, compliance, withdrawal
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 8.1
-Stable tag: 1.0.1
+Stable tag: 1.0.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -17,7 +17,7 @@ Conforme FR helps WooCommerce shops that sell in France display information that
 = Omnibus reference price =
 
 * Records the price history of your products.
-* On products on sale, shows the lowest price over the previous 30 days next to the discount, as the EU Omnibus directive requires.
+* On products on sale, shows the lowest price of the 30 days before the promotion started next to the discount, as the EU Omnibus directive requires.
 * Shortcode `[wccfr_prix_reference]` and a block for page builders and custom templates.
 
 = Pre-purchase information =
@@ -66,7 +66,7 @@ No. The companion plugins require this one and add their own features to it.
 1. Dashboard: what is in place and what to fix, with the fix proposed.
 2. Settings: license, modules and their options on one screen.
 3. Pre-purchase information: a product whose pre-selected option costs more than the price shown in lists, fixed in one click.
-4. Product page: lowest price over the last 30 days, right of withdrawal and review verification notice.
+4. Product page: lowest price of the 30 days before the promotion, right of withdrawal and review verification notice.
 
 == External services ==
 
@@ -79,6 +79,14 @@ This plugin connects to the Facilitech licensing service (https://api.facilitech
 The service is provided by Facilitech: [terms of sale](https://conforme-wp.fr/cgv), [privacy policy](https://conforme-wp.fr/confidentialite).
 
 == Changelog ==
+
+= 1.0.2 =
+
+* Omnibus: the reference price is the lowest price of the 30 days before the promotion started, as the law says, instead of the last 30 days. Long promotions keep their notice; with successive reductions, the period comes before the first one.
+* Omnibus: a promotion whose reference price is unknown (it started before the plugin recorded the price) is listed on the dashboard instead of silently showing no notice.
+* Omnibus: the daily check records only the prices that changed, and runs once a day. The history is kept for 400 days.
+* Withdrawal form: it now gives the store's postal address and email, as the model form requires.
+* Declares compatibility with the WooCommerce Cart and Checkout blocks.
 
 = 1.0.1 =
 

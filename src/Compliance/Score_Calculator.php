@@ -11,6 +11,7 @@ use WCCFR\Database\Price_History_Table;
 use WCCFR\Licensing\License_Manager;
 use WCCFR\Module_Loader;
 use WCCFR\Modules\Omnibus\Module as Omnibus_Module;
+use WCCFR\Modules\Omnibus\Price_History;
 use WCCFR\Support\WooCommerce;
 
 if ( ! defined( 'ABSPATH' ) ) {
@@ -192,6 +193,27 @@ final class Score_Calculator {
 			);
 		}
 
+		$missing = $this->get_missing_references();
+
+		if ( $missing['count'] > 0 ) {
+			return new Compliance_Item(
+				array(
+					'id'           => 'omnibus_reference_price',
+					'module_id'    => 'omnibus',
+					'title'        => __( 'Omnibus - prix de référence 30 jours', 'conforme-fr' ),
+					'status'       => Compliance_Item::STATUS_WARNING,
+					'summary'      => sprintf(
+						/* translators: %s: number of products. */
+						_n( '%s promotion sans prix de référence connu.', '%s promotions sans prix de référence connu.', $missing['count'], 'conforme-fr' ),
+						number_format_i18n( $missing['count'] )
+					),
+					'details'      => $this->get_missing_details( $missing['ids'] ),
+					'action_label' => __( 'Voir le produit', 'conforme-fr' ),
+					'action_url'   => array() !== $missing['ids'] ? (string) get_edit_post_link( $missing['ids'][0], 'url' ) : admin_url( 'edit.php?post_type=product' ),
+				)
+			);
+		}
+
 		$snapshot_count = $this->price_history_table->count();
 
 		if ( $snapshot_count <= 0 ) {
@@ -240,8 +262,51 @@ final class Score_Calculator {
 
 		return sprintf(
 			/* translators: %s: number of products on sale. */
-			_n( 'Le prix le plus bas des 30 derniers jours s\'affiche automatiquement sur %s produit en promotion.', 'Le prix le plus bas des 30 derniers jours s\'affiche automatiquement sur vos %s produits en promotion.', $on_sale, 'conforme-fr' ),
+			_n( 'Le prix de référence s\'affiche automatiquement sur %s produit en promotion.', 'Le prix de référence s\'affiche automatiquement sur vos %s produits en promotion.', $on_sale, 'conforme-fr' ),
 			number_format_i18n( $on_sale )
+		);
+	}
+
+	/**
+	 * Promotions whose reference price is unknown, as listed by the daily
+	 * check of the Omnibus module.
+	 *
+	 * @return array{count: int, ids: int[]}
+	 */
+	private function get_missing_references(): array {
+		$stored = get_option( Price_History::MISSING_OPTION );
+
+		if ( ! is_array( $stored ) || empty( $stored['count'] ) ) {
+			return array(
+				'count' => 0,
+				'ids'   => array(),
+			);
+		}
+
+		$ids = array_values(
+			array_filter(
+				array_map( 'absint', (array) ( $stored['ids'] ?? array() ) ),
+				static fn( int $id ): bool => 'publish' === get_post_status( $id )
+			)
+		);
+
+		return array(
+			'count' => max( count( $ids ), (int) $stored['count'] ),
+			'ids'   => $ids,
+		);
+	}
+
+	/**
+	 * What to do about promotions without a reference price.
+	 *
+	 * @param int[] $ids Products on sale without a reference price.
+	 */
+	private function get_missing_details( array $ids ): string {
+		$names = array_map( static fn( int $id ): string => get_the_title( $id ), array_slice( $ids, 0, 3 ) );
+
+		return trim(
+			__( 'La mention n\'apparaît pas sur ces produits : leur promotion a commencé avant que le plugin enregistre leur prix, le prix de référence est donc inconnu. Une réduction annoncée sans prix de référence peut être sanctionnée : terminez ces promotions, ou vérifiez leur prix de référence vous-même.', 'conforme-fr' )
+			. ( array() !== $names ? ' ' . sprintf( /* translators: %s: product names. */ __( 'Par exemple : %s.', 'conforme-fr' ), implode( ', ', $names ) ) : '' )
 		);
 	}
 
